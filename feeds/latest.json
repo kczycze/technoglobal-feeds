@@ -1,11 +1,11 @@
 {
  "v": 3,
- "generated": "2026-12-20T06:31:44.799802+00:00",
+ "generated": "2026-12-20T13:29:44.584725+00:00",
  "max_age_h": 30,
  "status": {
   "energetyka/news": 100,
   "przemysl/news": 100,
-  "transport/news": "blad: HTTP Error 429: Too Many Requests",
+  "transport/news": 100,
   "kosmos/news": 100,
   "ai-it/news": 100,
   "budownictwo/news": 75,
@@ -14,7 +14,7 @@
   "*/redakcja#8": 100,
   "*/redakcja#9": 100,
   "*/redakcja#10": 100,
-  "*/komunikat": 100,
+  "*/komunikat": "blad: HTTP Error 429: Too Many Requests",
   "*/pl": 100,
   "rss:nasa": 10,
   "rss:eso": 10,
@@ -26,7 +26,7 @@
   "rss:mit": 50,
   "rss:sciencedaily": 60,
   "rss:phys-org": 30,
-  "rss:techxplore": "blad: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certi",
+  "rss:techxplore": 30,
   "rss:quanta": 5,
   "rss:mittr": 10,
   "rss:ieee-spectrum": 30,
@@ -42,9 +42,645 @@
   "rss:wnn": 51,
   "rss:constr-dive": 10
  },
- "count": 377,
- "added": 63,
+ "count": 379,
+ "added": 92,
  "items": [
+  {
+   "cat": "energetyka",
+   "kind": "rss:ie",
+   "title": "China starts loading fuel into 1.25 GW nuclear reactor based on US-designed AP1000",
+   "source": "ie",
+   "link": "https://interestingengineering.com/energy/china-loads-fuel-1-25-gw-reactor",
+   "published": "2026-12-20T13:20:59+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "energetyka",
+   "kind": "redakcja",
+   "title": "China begins commissioning first 1.25 GW CAP1000 nuclear reactor",
+   "source": "Interesting Engineering",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwRkJXWUlFaDBRWE9TVTJ3dXZBWks0ZjVqTG5wcDdFc2FVVkNpd21JdmhEZUstNkpZR0tFTENQanY4cUVBMHA1VDlxNVhFaEpfbkdQc2xHTHAwdFhkU3dmdVRyUVFIcnppdnlDb1gyMUVUNHJfN0Q3cUtuS28tYzQ?oc=5",
+   "published": "2026-12-20T13:20:00+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "ai-it",
+   "kind": "redakcja",
+   "title": "AI can clone your voice. The next challenge is proving it’s really you",
+   "source": "Interesting Engineering",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNR1ZxbFFwR0VONnhlRFlZMi0zX2liWDFCbDJiaEYtYW80NUM1MC00d2JfekFBdEFPSTdTSy05R3ZhU1l1TlJlYjFUSWEtdG1DVVU5dDNBcGNXMnRYWTVCRGNpcy1wdU03SHZSQWdGM0ZyTUMtZU1jQ0VDYlhhaGNxcTd5ckl4cXdSbDhvZ2dn?oc=5",
+   "published": "2026-12-20T13:17:00+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "militaria",
+   "kind": "news",
+   "title": "Ukraine Flight-Tests Fiber-Optic Strike Drones Against Required Specs",
+   "source": "The Defense Post",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZXEwMFpranNDbnJZUXhOUFBBOFpyNmRzY1ZsZWpZWkxBd0Fxd1RNRUh2d0VlOGRSOEZIRHZpNE11TjNHb3p5M1dubHpuSHFIRkF3Mi1ITmFhVGdxeURycmVRRGZVeF9zWXpSSXpyenNQdjJZMnpTcHhNcm05anItWjJweTlzY1Axeml0UXczR2tNM3BJZDdqZE94ZWJjaGhiOWFLQlVWaS1Ialo0?oc=5",
+   "published": "2026-12-20T13:08:02+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "militaria",
+   "kind": "news",
+   "title": "Portugal Orders Uncrewed MV7 Vessels to Test Sub-Hunting and Surveillance",
+   "source": "The Defense Post",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcmoxN2wzVlQ4QmJNLVFtZ0VIc1o2ODhmN1dXbDVyNXFrTXZEcVVQX09HeFdXZVQ2YXl1YVV1OXN1Y1JlaU1yaEJPc1pyTGtZeXRGWnpBOF84cGNCdjl6X2RuTnJxb0FsbWtGbVJOOVRBaWstby1iYW5scXdieVY3N0VwSVMwUjZndHRMWmYwRW4xVDk2Vko5TlFkREpOM1BzWk9kQ2JlQWdEaXRNcHluUThR?oc=5",
+   "published": "2026-12-20T13:08:02+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "militaria",
+   "kind": "news",
+   "title": "US Unveils Massive $11.7 Billion Drone and Autonomous Systems Plan",
+   "source": "Israel Defense",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1jc05mbHR0dTM5MVpCcFQ0NkoxMmZ3WDZzbEdramNYWHlzUmltRjRwekRacGtoX0VEeEhjeG9DdEQwbXc3cnQyNE9JNkNLRXhHeGlLUWlvMzY?oc=5",
+   "published": "2026-12-20T13:00:13+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "New research uncovers hidden steps in breaking down 'forever chemicals'",
+   "source": "Phys.org",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xV3h2cmVtenlkZ3hVMHB5WGhaNVlFWjJpYU5mOGl4SHBLNmhReG9hU0E1QUQ1am9DNXVITlk2TUp5SDJDaG5LVnJaRFJoQVRlbmpabTVzdUdEZDNVZlNNbU8tWjRPWmNDc2wxSw?oc=5",
+   "published": "2026-12-20T13:00:01+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "ai-it",
+   "kind": "news",
+   "title": "Oak Ridge National Laboratory launches Lux supercomputer from $1B investment",
+   "source": "Nashville Post",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPY3hSeEpJVnlOLU82OHBUOV80NkwzS1poODJfd0F5X0ptNFJoOHd4WUwzZzk0eU5ObDFFRGdfTnVtbHlsdUQzVExSNFhDS3JmcW05TWoydlBqTWM2WEx1VTFNcUpYcDB1OWxMREFJMUhjSjJaUHM4QXFrV2NGTjA1cUVwM1JyQVJZRnpFal9PU0E3Vi1QRkRWR09uS3VZTVhOdVNSZVlfcFN1V29fY3N5OGZtVWlrS3dILW91dnlsVkVERGEyenZPbzlxTERFNVd4dThHUjdHY0ZuY1ZGbnJOdERWc1FNdElSVGxZOFFqcFl3M3JxR2lKdVBWcEFGN0NLZ3R5UEdn?oc=5",
+   "published": "2026-12-20T13:00:00+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "7 archaeological discoveries that rewrote ancient history in 2026",
+   "source": "Interesting Engineering",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTmxDaUNaUFdXWmtkV0FYaVNweFpkTk1fTVhGVFJPSlUxSnllMFc3aUlqZlpMNldBQUFCbF96NGxMZ1FLYXhBaWtVeXM2RU9RdzVzWFZjU3NUaDZraXZoY014Uk5SUmljXzY0T1RWWXAxcWxBTzFENmlvNy15YVZfbEpSUTJPWEl4a2JMdUVKbEJ1S3hSb1E?oc=5",
+   "published": "2026-12-20T13:00:00+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "rss:ie",
+   "title": "From poisoned arrowheads to ancient tools: 7 archaeological finds of 2026",
+   "source": "ie",
+   "link": "https://interestingengineering.com/culture/archaeological-discoveries-rewrote-human-history",
+   "published": "2026-12-20T13:00:00+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "kosmos",
+   "kind": "news",
+   "title": "Satellite images of Crimean Bridge emerge following new attack",
+   "source": "Головне в Україні",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeTVxUU1OcXNPVzh1b2pOTFFwNXRKcDcxbHpJUDVkd3hZY19ZVTRPaldkZU5aSEZ6RnlLNTdsanRVVXVWcWxXOFRPSGtZU2owUHRIcEVTREczTkZrZnFhOHpkcE5jMFhUTUF6VW1EU2tfVERhRDJjRTZNZVh0OXg3Qm9Ma08ta0ZUZkdCNUlpVHVDMGlWalJyeHh0a9IBoAFBVV95cUxQWjVYNXpYTDdCM1EwY1JuYUxpZnlONWtrenJQZExhdkc4VE5yaG1KOTc5QV9MQ25LMGk0T19xYktMNUhha2UyVVYxUW5xaGFkQTEwNnE3LUNEeFBMNGVjazZUNmFKUmNsTnpHNnVLM2plWGJsQWw3Y3ZSdnZQSWJ2M0loTFY3ME1OSndfNVM5SE9LYlljaGs1WmVEWUc1Yjli?oc=5",
+   "published": "2026-12-20T12:57:00+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "militaria",
+   "kind": "news",
+   "title": "Russian forces attack Kyiv this morning, injuring one person",
+   "source": "The New Voice of Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ0ZDb0V2OGlIOEVoMXRUaWRFVVpPMmNIQnI3eEdyUmZQajl0Mk0tQVV5T1AyUVZTcDJEQllRUGlla21ndGt2clJDT0paYk9vQUZ5dU5xN0hTS1JGaDd5Z1d2SFNZMll5ZWdHZ2tDc1FMOE9jekNaVUpLc25IekNLRFRNZklnRnVlWmU5ZEFDYlNHdFRlZDhpLUc2T2vSAZgBQVVfeXFMTTRCbUZNZnBNdlZYVTVtVTU1MVFCUGRjOHNyWnhOT3RGSm55Q3RNY2N5NHZIVXlaMkpoZmk3NnMzSjNydU9lczNEcHZpVmRvMmRuZUo5TE5Kd3k1WFRZcDBVd3JtblVWV2lhd0RjMTkyMVo2TDY1VFlTdG1QY2xoSmRKZjE5QmdKWGdRRVZ5V1F5MndyMnFkZVU?oc=5",
+   "published": "2026-12-20T12:45:00+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "przemysl",
+   "kind": "redakcja",
+   "title": "Celeste EcoFlyers tests drone with 8-meter inflatable wing",
+   "source": "Interesting Engineering",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdE5ROW5qcFhSa3I0cVRkQU9QVlZXbktEQldvTVRjVkFMVjc4UUpoXzQtOFJqN3VkTjNPSGozM0liOEpFVGQ2cnEwbEp1RHFQSUlkSW45dDV1QXBnWDJNeU9PMEZ1RTZZWnl2TnBLR2Y0ejFZeWFHQm9JRUZJYU90MnNHUXhDcXdYbkJjcDNoY3c5YVc4?oc=5",
+   "published": "2026-12-20T12:44:13+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "*",
+   "kind": "pl",
+   "title": "Firma polskiego miliardera chce wejść do atomowej gry na Wyspach",
+   "source": "Business Insider Polska",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRjNZdHNOa1Y2ZXNtaXhVMGtMRWREdmZCLUhwWm9EQmw1akNteDhMSWRkRzdTbEszZlVaRzh5YVJNS0lUREQ5eGE0azRKSTBxVXlwaXVIcW40Q2hIOW1XWUtMLVFfblBUNUdwdlNCMzdsdHlZeVRaclVLekt4eGt4M2dibXlaV3VPYU85NEoxUVBHMjhBbzJoYUxCbFYtYUxyX3BhaDA3SHVQM0xrYVJv?oc=5",
+   "published": "2026-12-20T12:40:34+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "news",
+   "title": "Scientists discover a hidden weakness in “forever chemicals”",
+   "source": "Science Daily",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5sN3J2TDMwby1EeUhKWkNqQXVjUUg5UU11RTBuN00wM0w4VFRST0UtVGZpczRKS1IxcTZRbEpDNDB2cWdKVnBfVXU0QjJNRkJrcGRNMXRGTDBCei1JWUN1MUZIY00tSEtqY0JHbG93?oc=5",
+   "published": "2026-12-20T12:31:25+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "militaria",
+   "kind": "news",
+   "title": "Polish couple get new home after missile destroyed old one in 2025",
+   "source": "Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPa3liQk1NU1VCTzhuRHl6U1RrMUhpY19qRTdjN0R3QzkzOC13aWhLWi1XZ3NFeVlWTFh3LUlBLVFlc2JKSm9PVXJ3YU9iSHpRX0owMjBXMXBFWkx5M0tQX2J3Z0NOZGg1WkJ0MFRzbkp5UzVWME9pLVBMcjJIdzg2OWdWbjhMWTVWeG5IZEZfYjQxS3pxaFVuZW81Y2ZhdUNKS2xrTXRUQk5zcVpaZFhTekRzdVA?oc=5",
+   "published": "2026-12-20T12:25:03+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "rss:ie",
+   "title": "From new Cancer treatment to Hepatitis B cure: 7 biggest medical breakthroughs of 2026",
+   "source": "ie",
+   "link": "https://interestingengineering.com/health/important-medical-breakthroughs-of-2026",
+   "published": "2026-12-20T12:20:38+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "7 landmark medical breakthroughs and FDA approvals that defined 2026",
+   "source": "Interesting Engineering",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV3gzSWs1dUtNOEFMTG9BSUlZajN0UkhKeFhZX3NMYXVJY2gtUzc3YlBJNWMxOFBta1kwNTlLUnViTUNUd3JzZ0ptbUc1N1JXb2M5ME5XVF9XRFZsNU5TamJqYXg2ZlFwdUQ4TzMybjZsVlpkWjFicHphQldQbTRZSU1FOVRDcVR5?oc=5",
+   "published": "2026-12-20T12:20:00+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "kosmos",
+   "kind": "news",
+   "title": "Attack on the Kerch Bridge on December 20: Satellite Images Emerge",
+   "source": "Українські Національні Новини (УНН)",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeWoxel9qQzVVbXIteVBjSmhMTzlmajNoWkVyd2doU3d0dVVqeGthajRqTUxNSmNIQnhwNzlpNk1NUzlQVWpVbEhSVTRiX3NEakhKb0g3ckJZcWhQX1VocTlkUHlTd1FFMnF5V0NwbjYwZ3JXanBRNXZTWDEtNFNOU1IxbGtFRWlNUWs4Y25KS1BIQdIBkAFBVV95cUxOSmIzbnhXMFk0QW9BSkVzbnJrcFZoMktQMnkxT2xfRDNDdV80bWt3ZXItM1ozdGlKaC00dW96YlJKbXd1eWl4RklyYTJFaXpteWZTcDlZVG1TenVBT1hXUTRGQS1USzhYOWFER3pnMDdBVTZKUU8wS0pNUHdWYzhCOWN2TGpaaU9UMVRlX05SWUw?oc=5",
+   "published": "2026-12-20T12:07:46+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "OpenAI's Skydive could render your mouse and keyboard obsolete",
+   "source": "New Atlas",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lQ0FESlNQT200R2h1bWFNRkFobzdzT0xMc09VOGJ4akNZbUFFSXAzSTRKNHRIbVBGQnNJY0tGeWJQLVNQMGRhN25DRzhON01JNDFlc2p5TDVzYXNjbDY3dmtaNkJkU3hkbUd3NktwNjhRVVlv?oc=5",
+   "published": "2026-12-20T12:06:01+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+   "source": "Ars Technica",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbV9QZ3BWSGFSNnh0UTlyWTVLc1VHdFVYU1h0b1N1a2VIeTh6R0RwenJBQnJzdUNuWVFZTHNENlVtQmppZl8zZm5JY3NjYktrRVdkLUF3OTN2ZFJib0loQ1gtcmZqRmNjTjJsOFBuUHJPbG9CbHVpc3Q3d3ZWdVplQXVxZzcwa1NWZ1NxZS1sa0QzMHZSSGpYYWJEaEJ5bDRrdjlTWEQ4a2p0S1hsMmJhS1BpNWhqYi1hUTNHejAyNA?oc=5",
+   "published": "2026-12-20T12:05:36+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "K2 Black Panther: South Korea’s advanced battle tank",
+   "source": "Interesting Engineering",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaFBvV3ZpWndDU1A0N3RiNG00UkpzYWRPQk9xZlJBYlo4QldvdkVVWHFUNzk1NHlsVDNQTjlaZ0FqeGVkT2lOTVFROE95R3FIRFhhVTBFU2YwalZLMjNOOUpZWjJOb1YyeDBiOG10SVM2M3I1TGt5T3RlUXdzellNOQ?oc=5",
+   "published": "2026-12-20T12:01:08+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "militaria",
+   "kind": "redakcja",
+   "title": "Finland selects ATMOS howitzers for coastal defense",
+   "source": "Interesting Engineering",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRnBaZWxJZTdFdXZBaFBCZU5WWjFZSDdhOUtxYW1YZ1A1MWY5dlY2OTdqN3BPWmRJTXVnOEM0czVndnhfSDdUQXJoVHRaTFhDSjVGQm5YOXctbm12NG1Ja3N6MndEXzJsS0pjbU1iZFF4WDNoTThQVVRVX2NEem8yakxWZUN2Z1Rhd1Jv?oc=5",
+   "published": "2026-12-20T12:00:00+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "militaria",
+   "kind": "rss:ie",
+   "title": "Finland to buy Israeli 155 mm howitzers to modernize coastal defenses",
+   "source": "ie",
+   "link": "https://interestingengineering.com/military/finland-israeli-atmos-coastal-howitzers",
+   "published": "2026-12-20T12:00:00+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "news",
+   "title": "Honda sets sights on Red Bull amid F1 2027 engine breakthrough",
+   "source": "PlanetF1",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yUkU3c0VKcTN1clRzYWd1TDFLbXcwRDczS0JwMmlGaDZXZFJibDNTRi1oeGN5N015NzYwWjRWaktGRS1LOG5qTzE1V2lhRk9UZDdENVdyZnVQZGY1ZGxHbUMtV0l3V2NFRzJBS3dONkNjWVZE?oc=5",
+   "published": "2026-12-20T11:59:37+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "news",
+   "title": "Scientists Discover a Way To Reverse the Most Common Form of Heart Failure",
+   "source": "SciTechDaily",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNOUNQWmJMZVozQkYwVFcwUUZOQ190c2JZY18tYjhKbnRZMzVNTVlCWUJlNUFOYU5xSEVibmFqc2IzRFM0VzNGbHpFclFkNE9lQ1k5bVJfWkdpSWE2T0ZaNmIwbGgyY0dPeml0RzZGYmdXanlJS2hrXzRRSFVoSGlYdVFIX1RyQWxpS2ZDejZlSV9LT216YkF5ZGl0TzRRN1ZBWVE?oc=5",
+   "published": "2026-12-20T11:46:23+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "EPG expands AutoStore integration for warehouse management",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYVNOUWVFLUpHa2lybXotTng5Sy1QTGNVUS1mNE1kRVJmTVlVVkh2dE5NZmtOZE5Va28zdEtSMnQxd09ZWU40ZTdWTXZTOFA1Rnc4bTRSY1ZiOGlhNUx1YjFvN0dSRXFOVHpvSmxKeTZMYldvYl9jdnh5aGp3Z1phd2xKY2RPSGpIZXNnYjJoaw?oc=5",
+   "published": "2026-12-20T11:42:46+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "militaria",
+   "kind": "news",
+   "title": "South Korea's KAI Unveils Low-Cost Kamikaze Drone 'K-LUCAS,' Aims to Accelerate Procurement with Mass Production in Mind",
+   "source": "BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvRFY5MmduMnJCbng2Ry0tU3NfTnF5a3YzSGxjMlBlWm0wU2JTUERXVzhPYkFJV2F0RFF2dFdjV1JRazM1OHY5WmJOa2tGZ2hSWGk5TjVHSTZpLXpLbUVsZWtRczFjMXE2NFNfRHlSTEJBSk9pdkE?oc=5",
+   "published": "2026-12-20T11:40:37+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "China’s new 6×6 Snow Leopard begins extreme tests at 13,409-foot Antarctic base",
+   "source": "Interesting Engineering",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeWM5Nno5ekltODRxX0RMNFNuMkVpVms0bXBxUHJ1WS1hZ3ZNMS1UMGQyZy16MUtCTVB6SEk0VllTdUVRTUVpbnRSUmVudW9lZjk1Y2szQUhnWm5DNW9yZXR6YWRsNllyUGVNMTRCbFpLU2twcEkxMnVXbU9lTTM3djlDSlFzY3VVUzFRcDUtWQ?oc=5",
+   "published": "2026-12-20T11:35:00+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "*",
+   "kind": "pl",
+   "title": "Fotowoltaika z obierków? Polscy naukowcy pracują nad elastycznymi ogniwami",
+   "source": "Energetyka24",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSDJfd1IxWmUxV3JxMTVVQnhXbzUyTXpjcUx5ZHpKcW1pYXNzelV0SDc4ZS14Qm5lcFpjLWpnYU5mejhZUEhKN0drY0kxcWEzOV9RQktiaFpEUVNtLWh3QzdmY2JkRGc2NnRpdVBIQ3gzOHRtbHFxb2d5aXVUQW5iLXp6QVRfUUdYOHhtbExPRGdHRkg3S0U4TTVjS2tVZ2dSZmk4dmRwaXdNb19iQm5Dai1mdw?oc=5",
+   "published": "2026-12-20T11:00:03+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "militaria",
+   "kind": "news",
+   "title": "Sudan army drone strike on displacement camp kills 13",
+   "source": "The New Arab",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZlB6dVYyZEtsVWlNYnYtSExJZ3BUcXViOXprTGFyam10Njg0WUF2WjE0VWlPVlhidHp6d1Nvcy1RRDN3VmdVNnNWRDZEajZIdXBjTWY5dGQ0UnI1WEZSdXAwRmhwWHRvNi1zSmRnMy1jTVQ1czdKVjR0SFRaTUJhMXlWT21Ld9IBiwFBVV95cUxQSExqSDQ3bkVRZ3pnQkN0ZU9yeG5DUF9jQjRPNldPTkNsUGtnemdmVnpKX2N6RXJYZHNCSXgxajdkektjTU14QzAzSnB5M1NJWmtNQTlzVk1XeEt6bG1WZTN4bWJVS2JMQUhZYjljTUFXOWFaZUpZTVZRM1lHTVk3ZVc2bXF3bTRDWFdZ?oc=5",
+   "published": "2026-12-20T10:58:47+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "news",
+   "title": "The Year’s Top Science Stories: Physicists Highlight Strides and Surprises in 2026",
+   "source": "TheWire.in",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZmNwNTRCS0ZpU0tXVEl5eHVoMTlCd0dKZDVYdU5xSEt5eGIyNUEwQUhKZzM3U2pVeVVsOU41anNpS29keF9LckYzY0V2WFdPTk1iaUdkVTJPRnU1TndLaS1fRnhXRC0wa1c0cFMxVzVFVnhLVGcyMUhWVDNKd0hVcThJMGs1dXZwcXNJWDdHUzlLbXBacTJtRldwRE85SnBLTkQtc1U4Uk90S3pDUjBtNV96TThtYnUt0gG-AUFVX3lxTE9oM0J0a0x5MGhrYkdpYnVTekYtNXQ1SWRaZ0RkZnNwNElMTEp5b3U0cU41anlXVDB4RHFHLWc2VWltNEZmUjIxTDBSLVZWMlpaVzNaWFNXZlROUFBrMlY5SS04eEtJZW1aMDVKN3lIaVZwTFBWX1hyclZzZlNMX19oeThtRmlYZFlQa002MEpXTDgydFlIcm9MMU9POGZzOUQ2U3J2ZmRKb3JOSUFiV0xtV1p4aDYxSkVhYlVlMWc?oc=5",
+   "published": "2026-12-20T10:41:04+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "militaria",
+   "kind": "news",
+   "title": "Ukraine launches new drone, missile attack on Crimea bridge",
+   "source": "The Korea Times",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUll6blFYMWF3eFYzQlJLU2tNa2xmRVpSY3k5V0MwdHZ1OVhSSlhwLVpmVmlpTnpwZzR0QkNxRVV3ODZlb0EtNGhrdkkxUDJjQThJQmhBSlFESFFubHBiX1ZnUHQ1aFBqUzdJeDhrNjhVWGJuMXVndGNIOG01RG54Q1Z5T05HWTZxSmc1aV9QQzBBZ2lwWFFUV2ZDYzNZd2tWTWY1NNIBqgFBVV95cUxNMzdSMkJCWnkzRFg0S2J5SUxzNnNPbWJHNGdnc1I3VWhCQ2h5UmQxSmZid2RPdmVDTjBFcUhPcGU3RjZRaDgwamdFMTdCTlp4Q1FjUWtGc1liTktzX0hEQjE1YmlzZVVSYnNPMW1kbDZiYVN2OEllbUZtWXQ0SllkX25POTVZMWtGRTdyV0gtRDVzODNYdGFLb09QTUxvdTJJc1cwNUd6blNhdw?oc=5",
+   "published": "2026-12-20T10:40:03+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "Rupendra Brahambhatt",
+   "source": "Interesting Engineering",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yTGd3eVhhSl9TVE5EUDZRc1ZnWlExTzNxN1lzZ0o2VGltYlY4SThETG42RmdMdTZtcncwZ09IZVE2Ny1YR1JiTE1VaGpOQ0JjcFlFcWszdnhtTGI5UWpoaWk1cmdmX2xRZkN3QlBrZ0QxUEhPV19jMmlmYw?oc=5",
+   "published": "2026-12-20T10:31:29+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "*",
+   "kind": "pl",
+   "title": "Depresja a stan zapalny. Naukowcy odkryli różnice w reakcji układu odpornościowego",
+   "source": "PolitykaZdrowotna.com",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JZ0NnZ3VoV0xyVnJtemhrUzFwSDlpZWRlRUdFbzJCc1ktS3dHZDhxNU1SOUZjUGVDSUgzZlh2c2hpXzlLbFFyNXhZV251QlIzSFltWEpwT25mMDl2YXJMZjVZdk1WMVVqMkY0U2NJUTdqSmxxYlBSS1V3?oc=5",
+   "published": "2026-12-20T10:30:00+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "The 5 best sci-fi films of 2026 – including an unexpectedly child-friendly entrant",
+   "source": "New Scientist",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPNXdtTDJrRTZiSlh5cDlxTVdFQXlPaTVSLU5aRkpjeHBRaXF4Zm5rQ1lTSU0xOWI3M2M4UG1UTENZWmlEbFJYWFBfOTVOUUl1Mkx5c01paDRQU3FpZ2RzWWduVTBGRWZMR3dRejVHbEk3eTB5N3pFQVBtckhEOXZRRXN6ZzR4R0V0dHN1c09qMWNrRzRlc2VMN2lqdkRyTW5ubUg1UXYwZTV1bS1LNkZYT0QyTHpaTTlHdE13TjFLSHp2ZGN1?oc=5",
+   "published": "2026-12-20T10:25:53+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "news",
+   "title": "ATP & WTA Year End Award Winners- From Jessica Pegula’s Service to Rafael Jodar’ Breakthrough, & More",
+   "source": "EssentiallySports",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWHF6T1NEX0ltMWpzSDI0b0NoU1JxNV9GZm4wcFhGRFlsRjlwVEFTSkJmOFdPZ1lXMHR4LTdzRWVzakZhMEJnVWwxcHhCOGctOWJ2UV96NHZRZXpNRFlLSWR1MUIzMl92bW5UVWgzQmtfa1p1dHZoWklrc0lKa1pOWTJ4SDlwQzNkWWU2NTluUUZ6NFBia0ZfLXZPZ1ZjbDBXR3gwMUdnN2QxSnRxaDhMN080SkRjS1I0YUtUVG5NZDVLRFRjNTlwSFRZSzVOSDJBeDhCWERvNA?oc=5",
+   "published": "2026-12-20T10:01:00+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "news",
+   "title": "Anastasia Potapova’s 2026 season: A clay-court breakthrough cut short by injuries",
+   "source": "Yahoo Sports",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHNLd0xSU1RIQnFFUFVOb29lQ2VPN3VLQ25WbThiR2d2RjJYZHZQTWozdjRaeTNHSGIxcmxjSG5UOGtUd21MdWlraW5GM0VMX0F0Slh3M3g4U3VqNVB5RkhJQlU2VGtXQUlacWppRmxYX1BfbUJhZjVSb0lTVjl2djgtZXN1eVB0OEZsX2c4RzduNE1GX2c?oc=5",
+   "published": "2026-12-20T10:00:26+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "news",
+   "title": "Superconductivity near 0 °C: physicists report a breakthrough",
+   "source": "Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTFVfWVJ0ME9jNFRxblQ4Y3A2bmxsVkFuaGdXczh2YmRLLTgwajhRRzZPQU5CZ1hFSmVsclpTQXpNU3VxSmtfeVJHWmZYRmpkTE04d2JJMTVPWHJzVmthdmdGTnJiRldka0Y1RzNib2JDM3hhb3JKQUFNWm1aQlNRejRvdWhmX1c4eXhGclBMTDJ1N3VvQlVCYzhzZ1RVRUs4dlIweG5RVlRvNHkyR1pjaGpONjNNenM?oc=5",
+   "published": "2026-12-20T09:55:33+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "energetyka",
+   "kind": "rss:ie",
+   "title": "US researchers synchronize thousands of nuclear spins for more reliable qubits",
+   "source": "ie",
+   "link": "https://interestingengineering.com/innovation/us-researchers-synchronize-nuclear-spins",
+   "published": "2026-12-20T09:54:21+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "ai-it",
+   "kind": "redakcja",
+   "title": "US team aligns atomic magnets to reduce noise in quantum computers",
+   "source": "Interesting Engineering",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNX2pTUmxYU0t5TUdoY09zNUxEVmJoSC11TmVqczdid2VRSGswT05xbWhieUpUZGNqdUdUNm1UN0EyM29nZG90aVhSQ2lhWTZjZWJiQ2R5bnFFWE1TcUZPX2U3T09WMHRwWmJEU3BBeWJqcUprbHB5cm1wUEY0N2FKdS01OHB5cEJyQnpKaDFaWQ?oc=5",
+   "published": "2026-12-20T09:54:00+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "*",
+   "kind": "pl",
+   "title": "Kwasy omega-3 mogą wspomagać walkę z rakiem. Naukowcy odkryli mechanizm",
+   "source": "Alert Medyczny",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWVNX2ZSRXRjWG51SVRpbktSYmRhTUxEdmxaS1VuQ2dUUWxkN3V3bjZ0QTBzTVM4ZUpIX1d5S0xlejNzWlBGckdNNVJCNEJNN2MxT2N0TktUYmdadmJRUGtNMy1NYnNienplYkNrOVRKcm9tZDJpT1M1b0dZWTNlUzRBOE15TTJ1a0hRZnBrUEs3YzVFTC1ZbXJuS1I?oc=5",
+   "published": "2026-12-20T09:45:00+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "*",
+   "kind": "pl",
+   "title": "Naukowcy stworzyli jadalnego robota. Napędzają go soda i kwas cytrynowy",
+   "source": "Rzeczpospolita",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRlNOSGtNOTJZQlpGTzU1cXo2U0ZhdHkzbU5UT3A2aDE0Y1BsNnk0THNDVDhmQVFhZVA2MHlJOGFrOHVzSHdWQ0JTRmVwcFI0VkRLTS1MZFFaSDhXM0xXTjBtbS1wLVpSNUdJZlQ1UlkxS3BZN01iY2dLcVNrY0pGQW1fOEVHNk1wLU45UVhVRU1kM003MzYyQV9pZ1FrRXY0ZllZdkRjYnBhdjdDczB1My13?oc=5",
+   "published": "2026-12-20T09:34:00+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "Does carbon capture work? The science and its limitations",
+   "source": "Interesting Engineering",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ZdlN6MlRBcHh6c1B4Y2txeElWbTUtZWNMVTRfMWRJS2xTblJkSHEyTUp0cnBnRFQ0VExSbHRxZEFRNVNVQ1I0MGlRcnZrOXVoVjlKSzc5azByWV9JNEpXVnN6VFpSVnpRQXRlUHpiZTZFbThMWDU2VFpMRnVxUQ?oc=5",
+   "published": "2026-12-20T09:24:38+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "ai-it",
+   "kind": "redakcja",
+   "title": "Cryogenic chip handles 3,000× more light, paving way for quantum internet",
+   "source": "Interesting Engineering",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcDRtdlF4OUNxQ1pIcEsxV0pXd0M0OXoxMzdGaDR1SUdYWGhuOFpoTWdPbmtYT1lOYW9PZGw1M1E4aWxIREptUUtwdzlfUWtfNHlzdUtybHplN1I4ak1HSXpZUTZsQnByOW1DdlBmVnhTRkl5UC1JcXRjNkViUlQ0LUFoaXJiczFYQklndEYxVFBYdkE?oc=5",
+   "published": "2026-12-20T09:17:00+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "militaria",
+   "kind": "news",
+   "title": "Ukraine stages new attack on Crimea bridge, Russian official says",
+   "source": "Al Arabiya English",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZUlIWkFreEQtN1pMVTIyRkZnWnFrUTgtNVBiajNKeGRrMEsxQU84bnptRk1aeUI3aHZ0YzVNeXhEU2Y0dXhOa2ptQ1RhUDgzSTd6V3BSOXRYTU15bGFjUUVTeWhyNlhkbUJubnQ4YzlzQnFhQzY5NWpLMmxZSllpTVJCYzd2QXFWN2R1U0Z2N2hjN3pLQkoxNTdCZTdLS3hhOV9BOGIyQzRNX09Ob1kxU2hzS0tuUWvSAbwBQVVfeXFMTmEwWE5iZkFTYW55eEFTcVF0M2RJby1yX0pfTzR0clk1WGg0dVZBUVQ0ZFIzR2g4bHNjZGt2S1lZYV94Qmo0TVBEVUhQVTNtbFV2N2VHQk9GVk02emtienNjYm1EUUJQM3h4dFZKOE84TXpPUWN6d0dRTXFPMXl6dDlyNFBNNlExdlZkZlNyR3JxazFWYnpwWm5ieWs1MU42NzVfMkxRckd1S1BlUTh5eHdVaTA5RzFaci15VG8?oc=5",
+   "published": "2026-12-20T09:08:00+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "news",
+   "title": "Science Names AI Math Research Top Breakthrough of the Year",
+   "source": "조선일보",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOWWJ1bWFVVUhnMHJST0sxN1c3N2t5cWtMSlhUd2xoN1FmZl9TT3hoelVEYVo2R1g3RzQwd0RMM1FyRkRnU0lRUUdodEhhVXVObzJjeTVPTld2VGlaaVMtbEpOTkE0cE4zOERwUGhnY1VfdmVWRXZCT3ZDVjJNWFhWa28tMnFwOVJk?oc=5",
+   "published": "2026-12-20T09:07:08+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "przemysl",
+   "kind": "redakcja",
+   "title": "Ready Robotics Forge/OS 5 Eases Programming Challenges",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZXhySW1RLWVVSkhNOWEtRVFXdUtWdGg1YU1mNGhKOXJTajJkN0lDa1drbmV4S2JQTjhacUh1OGhhQkdhZlhuY0xkLUdCQzNfZVdia3lUaXNGWlVQYnRGb19GajFCTzN2eDlBNHk4a0tDTjJ1SGs3NGR5MFlhTHkxMEVvOXMyWG9KMExhLXktaw?oc=5",
+   "published": "2026-12-20T08:54:53+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "Best of 2026-12-19",
+   "source": "Science X",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53d2ViSW9hbDZLUi1tcGJRNzBPNzNBdWtBV2dtNEFNWDNhQ1M1WlRaa1lyS1RHSlBudzgwbmpNOFc3aklEN1p5QW5uQWZPNF9iVEJMQTFoMjkwdnhZVGZWQnR0U19BQdIBZkFVX3lxTE53d2ViSW9hbDZLUi1tcGJRNzBPNzNBdWtBV2dtNEFNWDNhQ1M1WlRaa1lyS1RHSlBudzgwbmpNOFc3aklEN1p5QW5uQWZPNF9iVEJMQTFoMjkwdnhZVGZWQnR0U19BQQ?oc=5",
+   "published": "2026-12-20T08:43:17+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "ai-it",
+   "kind": "news",
+   "title": "Brain-computer technology moves from laboratories to hospitals in China",
+   "source": "Qazinform",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM3J2SnFPV1lKaUlYUHR1N0lnd3NhTU14bXF3RFI0SWlGdkQ1SlI5UXdfMzdMaUw2bV9kUlpManNLT0ZJYmpmbDJpMWNXWFE5T2dCdXl5NmxOWkllOGM1S2RkWkVWWl9iODZ5azJ1RUZnZWhjUUpPc3R6dlBxUkRLSU44NUFnNUtybG0zSmsxY3h1RzB2dGcyU0QtZ0NMVVMwV3NRbEpxSFrSAagBQVVfeXFMUGZDLWVyMHBqeHNYMWlocDRGYW9lMWsxaDluMWp2b0JDc0txZGxIUjZnbG1nSU40cnA4dWZveS1xUlhxb3ppVERGTVE5eE9wOXMwQkJsS2JZNWsyazdoSldJQ2xHMHI3UndXR09qODZNdmNXUU03WWxsdkdSeV9wUGJtUWJOY3czZUtsQ2d3QnI4aTN0WVFEZHRjNjZMSjJHbG1tU05BZkNQ?oc=5",
+   "published": "2026-12-20T08:39:56+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "*",
+   "kind": "pl",
+   "title": "Chiny depczą Muskowi po piętach. Kolejna rakieta zalicza precyzyjne lądowanie",
+   "source": "PortalTechnologiczny.pl",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcUFxNVJGWHJvMnRUV1lpVXBteVUyelJyaTJNTkNKeW5MVnR2cXV6MEZfWTFGT0JxSUVGeWVKd0otelJGNUg2MzVEYWttUUtUTE9oQUtOaXlFaWpNV2hxNWZ4ZmxzNl8wcmlScmZFTW9TSWpqcjVEQjdDMlRBeVgxS3pOOVJ0OC00eDZ2TnkyMEZqVHRmdmJwSHg2YS1KWWw3SkNBQ1JoM3JCWTViNHc?oc=5",
+   "published": "2026-12-20T08:29:30+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "Clever gadget works like a digital nanny to keep your child on task",
+   "source": "New Atlas",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQc2F6UzMyQTRmVllLYW1NUVJrY1doaHU5ZmFKRVo3WWYzamt0SlFGaGpOZVR5UTNuc0dQd3ZBZXJieWRLVkM2TTVaUm41R0Raa244MXY3bllWelNpWnF5WXBaYlNjTHN4UFlleVYzQjlvcVFiQUZJTVR6M2dTbUNBNFlkRQ?oc=5",
+   "published": "2026-12-20T08:11:47+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "*",
+   "kind": "pl",
+   "title": "Magazyn energii 5, 10 czy 15 kWh? Kiedy dopłata do większej pojemności przestaje się opłacać?",
+   "source": "e-magazyny.pl",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcVFCb25YOWl3U2pFVVBYbVU3UW9SLUlveGJKWEh2VU1vWjVWTVRFZ3hBUXNROGxJRDBoRTRfcnlGS0pMMHlmdHJ6X2pGVV9za0pSYUhnbFNidmF6em5SaU9lWC1hMk9PM1Nua1JoWjBJam52d3Q2dFZjS2lkQl95LU4yNXBsOWFxZ3kxcVlkZXNiVkRhc1E1bWk0di00R3U4U0hkVE5JamIwd2lUcDRKWUFGWUJYb2s5MlFjYUZQMFJOUm8?oc=5",
+   "published": "2026-12-20T08:00:00+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "przemysl",
+   "kind": "redakcja",
+   "title": "Badger Technologies upgrades Marty robot at 300+ Stop & Shops",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVRrVGRtVEE5VE9sSkZKNG5fM0c2Q3A5NWl4RnN6YjIydXZqdmVUVHZYTUg0Ukd5U1pRcmxDWmlLUnl1ZEx3emVqc3BQeEVXOFJXa0thcjV4X2FSY0hkOWhxSWo3akFULWV6anJTU2dwalNvc1BUVFNDTzBlRURYcW1wSk1QZ2tINnc2NDJiX0RXVDgw?oc=5",
+   "published": "2026-12-20T07:15:54+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "news",
+   "title": "Scientists discover first new land mammal from US in 80 years",
+   "source": "The Grand Junction Daily Sentinel",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQVE5Ga0pqcXJjdFNMcjIzb1FJbzh4WnZ0RVd5Smx4WVBMLXJCdzA4a0owNzdBeG9VYzRLQTBUTUp1ekV4YXBwb3lVS3RsR2VCeUYzTzJPOFRZbXVyZHVLMmRmSWFvQzFOekUxZnh6aDQ3LWhRektDbi1mOGFGZFFUMnlpSkNfVDluRVZqMlZPNGp4UGkxcTV0TDVGLVpFS1p0TlQ3bUcyaENOVEFjLTFjNmpQRTQtQktTanFONFZ2cjdtSTA1cTd1WmlFeUJuT2RWTXFmYUJHbDRIMHhLOG9iVXhYeGZQMFZ6bm5oUDVxbTBpZ9IB9wFBVV95cUxPSmdGUVRvR2tET0QtSzFKR0c5bEVpelAzQmJNMlBsZ3BROXc5dXdVUVlULTk3RnpEQzNvT2V3YjZucC05N0x4c1IyVENzNUplSUE4aWdGN243Y09uUW40eTl4Tk1aaUhZb0VnWEwtREx1Y3YtRktjSTNFamhJbVhCNmRybTNGY004cFpTaTNObVpHRkYwLXVoX2NLTW5Gc29vNXVfVFhoWlJrRFN2RFA0VDZzdVhFMXpQbkRXQUItMkpJMTVNRlotYmh0R2ZjT2lzQ0JYeENOZE9DLWpkVE1zSllGbG44bGF2R2ljWndoaGowYjNsaWtF?oc=5",
+   "published": "2026-12-20T07:15:00+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "Rbr50 Company 2025 Archives",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9oVXVNdHhqcXV5U1NBRTZCdDNRaERqTmlJaEx0RWZOVUtNaDlQY3BLSzVKSVAwdzQtWjFNcVd0MzI4SllBVEhjMHJzMk5oSFk2Q1BoZks0NlFQTTlaZHJRT3ZYMTlfcE9iOHJqWVFxV2k?oc=5",
+   "published": "2026-12-20T07:04:23+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "militaria",
+   "kind": "news",
+   "title": "US Expands Drone Dominance Program with Eight New Autonomous Categories",
+   "source": "Israel Defense",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NS3BtckxHcVVSRUhlbVNHOWhLNEtNeklOaDhoYlBnZktQWEhzV3N6WmZlajg1N2xHQmdnSG01WHVUSVA4M3p6dlZJTVdUdjBxSEdpZEI5Rks?oc=5",
+   "published": "2026-12-20T07:00:00+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "*",
+   "kind": "pl",
+   "title": "Chiny magazynują energię w sprężonym powietrzu",
+   "source": "Gramwzielone.pl",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPT1RjRDFaNlFJYTk1ZUw2a1VMeU55QXZoZUdONV9tNWdGaTNDTXQxNmcxaF9WbzE0VkJQTUQ3NnVwaHc2WUxMSFBQdXowc1V1UFI4LTlJMm5sdDhlREI5SDFMSFhDcHZGQVhMZTU5N3gwS3ZIUjdHQUpmMXBqbmI0aXN5bnRaUW9mdmxnWUhHQy1LdGZiekIweGR0ZU9HbUVvM0xVNld5Zw?oc=5",
+   "published": "2026-12-20T07:00:00+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "*",
+   "kind": "pl",
+   "title": "Magazyn energii w przedszkolu w Trzebielu",
+   "source": "Radio Zachód",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aTzhILV9ZRUJBbXhlU3M1TDJhOUJ2WGsyT3hBdlFmSThkMlVITVF4RmtrVzZhaUc1SWlhUGVnOUpMNlhSZk94YzliYklUTFlzNXg4MUZNUGdUWHVfa09iSHcwYW0tRDVGdGIzMHNJMnN1NHZ2ZmVr0gF8QVVfeXFMUE5rbFIta0JnNFprTG44OERZRGxiVWJDYjBueUZUUFlQUjhOV21YcDRIdEZHMTFlN2JlZFBZY3g4U1RocU1qRWhKMXB3RnBscWp2djlNS21BMmZPSnItUVZibHNqZktqVEFSWEpxUWJsbHN4WjhpYk81N3VJZA?oc=5",
+   "published": "2026-12-20T06:49:00+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "How to Manage Growing Fleets of AMRs",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSeDlnUUpMWUNxLVVNelRMdVp0NEhIbjBoVWUtSHkxeFdtcVFXUTBiSzJkZEZJcFZqSjRUSnBIeTlReWxoVHczZWZfbkVFYzVGS0RoUEVZX2VRUk1lTUkwd2FTQk5fTHUyZk9KejBQVXlidHhxYVlB?oc=5",
+   "published": "2026-12-20T06:41:01+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "*",
+   "kind": "pl",
+   "title": "Polska włącza gigantyczny magazyn energii. Wreszcie przestaniemy marnować darmowy prąd",
+   "source": "Spider's Web",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNcTNRY0RSY2NwMzdpcEZFbWttWDZJLWNEVWRZeURKbjM5OGlDQTlrQ2cyVWtaYktyYWJfcHo4alRwLWU2OVRZMmFpbW91cG91QnRWQ0g1TERDbklQVzJsQnRXMVpDZjE3Z3B4VEYzSDlYemsycWRMQkpfWkRnaTgzWmtPYzJFWFk?oc=5",
+   "published": "2026-12-20T06:30:00+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "militaria",
+   "kind": "news",
+   "title": "Explosions rock occupied Crimea as drone attack targets Kerch Bridge",
+   "source": "The New Voice of Ukraine",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQN1Nuc1VWQW9pVUI2azNsLTgzZm03T1BFZjVGWFV2X3E5LS1hcFlZd09tZ1AzR2ZfYUxIMXZfSHZOZ2RweVFFSDF6RTItd1QtcXJ5SjJYdGYyeDFEb1ZLblhLMEtvUXB3UTYtTzhWeFdNdUd6TGY5UW54b0Zwd3VoVXBlVXIxdXZ2NWxqR1FCVDVrcDdDRmVvc3dlMDNIR2k3VFM0U25HdWQ1RkZWTVRMRG9GYjnSAbABQVVfeXFMUG8wZWhYTDBZb1M5dVRHMV9kWndxSmZuamlfQ0JueEFDWnpjb2RyWlJYX2pWSFgxY1NtM1FvM3ZYZnlDU19YWWpyZ1I3UEdkS2UwTjhWT2l5a18wOEYtV3JUbmVEVzc2WjVUeWFuQjc4V2R1MXliR01EdUZIdUVNeFJoZmRnenMwandpb0U1QTdsQlhzYVR0VjQwQTQ4Nm5jVnUyT3NfcUtVLUE2NUJZSUQ?oc=5",
+   "published": "2026-12-20T06:12:00+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "ai-it",
+   "kind": "redakcja",
+   "title": "Edge computing brings AI closer to material handling, explains Toyota Automated Logistics",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdC1KVk1iNEtxOElEeXZaOHRmRTVtaVNRQUlKMC16TThwS3FxdHlCQW5kNG1jUWdULUtFcG1kekQ0cnc4bWp5SlNJOXJrc3Z2UHZ3N1hCbE16a2VXclNKNE1QaVFUem9wLTdwOGU0Nkg4SkdEcnlWX0pFWmJ6eUNqS0tqdWhqSXVsUHk4ejd1UnMzWTVxTGcwX2pycTE2Zy1xSG5yVHYzNjhsYkJic0RycDNMUEJpRms?oc=5",
+   "published": "2026-12-20T06:10:33+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "przemysl",
+   "kind": "redakcja",
+   "title": "sandhya tr, Author at The Robot Report",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GbEhtWHI3ZHk4Y2hTUnlscUZYbzFSclpxVGpZejJPZEoyOXVFZzZqUk9vWUN2V0xJWDVEdUZNNXgzS01ZTzRuOUlhRnNsMzRMTHFXTkRWdUo5VWhMX1VhVnQwV28tbEFPbGRNRlJWREVDQlY5YXFoUHd3a1pEbW8?oc=5",
+   "published": "2026-12-20T06:10:31+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "przemysl",
+   "kind": "redakcja",
+   "title": "XACT Robotics’s ACE Xtend Protects Surgeons and Others",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaWRvN1hIUmNGSkdfSWVER1NfM0t2bEpKR0RFN1dyeDFHS2FfdjlhTFE1b2RhV0k5WXJ1MnZ2OExDRTlIZnB5UnhSOVJMYU5VZzJVcDMxSlczQjR1clRzQWFmSF85NGF0dnZRVmFPclJlTXFMU092WnFudnY2OS1ZQWR4MUtGRTVUX2t5YnhB?oc=5",
+   "published": "2026-12-20T06:10:29+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "przemysl",
+   "kind": "redakcja",
+   "title": "How can sensors be used to increase warehouse automation?",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWjZXQjVlaElST0YzdmVOVzhHN1Y4d2hyTTBTUWtNR2w1VXdoVWk5bkY0N2QydjhtcXFhbWcyNFBkVEZId3d6WmpmdDFqNTVkZWl1YkU5aFlzM1Q0a3NjSmp6MVY4aHRBRlZ6M0huRUtVSU1keFhyT3ZGZDFVQlZ0R1RQZG1MX2NoSS1pN214dngxSk0?oc=5",
+   "published": "2026-12-20T06:10:28+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "przemysl",
+   "kind": "redakcja",
+   "title": "Automated Warehouse Staff, Author at The Robot Report",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wRGpiaEtUbXp2eUNTYkhpWUpLeHdJbVh3N0thY1c2M2l3RjZQWm1sakVQSTFyVXN0UDYzbUJpZ0Rpa0VrNTZKTUlWb2ZmWjhCZnltNnVRQ1RFNjRGWF93aW1zZ0RoRzRTajFVQ0U5UmVsZw?oc=5",
+   "published": "2026-12-20T06:10:06+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
   {
    "cat": "nauka",
    "kind": "redakcja",
@@ -94,6 +730,16 @@
    "published": "2026-12-20T06:08:06+00:00",
    "tier": "T2",
    "seen": "2026-12-20T06:31:44.799802+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "Rachael Pasini",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Bbm5wYWp6NXFGRXJUQ0JPTFVsOHRkR3A5b3UwUktxenJsNFJwVS1seVlSMlU2aEZBeE9QbW1wd09idldiaUl3b0JfcDlfOUxsdThjdkJMV1hyQQ?oc=5",
+   "published": "2026-12-20T06:08:04+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
   },
   {
    "cat": "nauka",
@@ -155,6 +801,15 @@
    "seen": "2026-12-20T06:31:44.799802+00:00"
   },
   {
+   "cat": "militaria",
+   "kind": "news",
+   "title": "Ukraine’s New Czech “Drone Hunters” Show How Air Defense Is Being Rewritten by Cheap Threats",
+   "source": "Defense Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNGFzbmctaW5NOUg0dmRacWV5UWZhZnJOajdFNlVQYmxZbzlIY3A4d0RSSklZY2tzRmtxNlZOcDV3N0E2QlRLalJsVjJva2Z4Sy1RRHl0TnNpWkNzVHJfcFI5eVdFU1hxel81OU0xV3l5TTJXcmlOVXZ1QW1fRjlEcVBpWHFUcExhU1owSlJCWDZ3bHZFWnR6dk9pUmtDVU9ndjltOHFkb1pieTR0U25wWV81bVhoNTJKQ25seWxZa01tVlNvYU1laA?oc=5",
+   "published": "2026-12-20T06:00:00+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
    "cat": "kosmos",
    "kind": "news",
    "title": "Friends recreate a rocket launch in the snow!",
@@ -162,6 +817,15 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUEJHdWZVeVdPUDhvbjZpVEEyLUxGU3hwbUREMU94ck93cWR0cUVKc3A0Uno2V0xER0MxUnZKTXppaWVzWXh4SC1Oa0tWb0xTVzV5dUJQeWRwYkUyUkJ5OFlSeW0tWVh3YVowN3Y3VFpPVUIzUXNRNmZGVE9hVUFzbVd3d0hWcnFxei12aVJqTHFITWd5dE90R2ZibGhRYTNGUEFLcw?oc=5",
    "published": "2026-12-20T05:50:06+00:00",
    "seen": "2026-12-20T06:31:44.799802+00:00"
+  },
+  {
+   "cat": "*",
+   "kind": "pl",
+   "title": "Harmonogram lotniska CPK i kolei dużych prędkości sypie się jak domek z kart. Z braku pieniędzy budowana będzie na raty",
+   "source": "Warszawa.Wyborcza.pl",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORFpoLWxkWGUtSm9mUkN1X1hBR0tiNlBJOV9xcFhSeUJ5MW1wSVRCZFB2SzRRTFF0bDVmQnVVeEJzM2pIR3JZTG5waDRoQ0ZGaFVrLXg5N0RnQkZVM2pNZUoydVhONHE1TTliOUdNeDNRX2xCVWp5M0FoS21wY3IwNW81NXE2QWI2bUpjbGNMaDRZVURkNF9NenJHZjI2Mm4xQ2NUMGdQLTVMQjBQYmNkNWtCLWs2bXNsendnUGFIcw?oc=5",
+   "published": "2026-12-20T05:26:00+00:00",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
   },
   {
    "cat": "nauka",
@@ -233,6 +897,16 @@
    "seen": "2026-12-20T06:31:44.799802+00:00"
   },
   {
+   "cat": "transport",
+   "kind": "redakcja",
+   "title": "France’s new 100-mph electric sleeper trains don’t quit when the cables end",
+   "source": "Electrek",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRFo2cjcwYURqOWUyTDFsNGp4NXlES29sWndEQ3BwLUpRX1ZYcWMyTjZYc3Y4VkNsdUF1V1NteGI0Ym5TZ2NiSlQ4YkttbXFndWQ2VUVCUnVyREVjY1l1TElyWjdINmxyNGtBWVBMUTNPWHNuVWtlOWNpc010WGxLQUdXOXNQeHdnOG9pMjJKQ190eWVMWlFFRzVESnIzWUozcC1rUm5Zdm4?oc=5",
+   "published": "2026-12-20T04:52:00+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
    "cat": "kosmos",
    "kind": "news",
    "title": "Rocket Lab Flies First Missile Defense Mission Under $266M US Space Force Deal",
@@ -249,6 +923,16 @@
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZE9nUE9td0VqQV9acy1fT0t0MjQyZzZUcUtKeHlWWTVuY0NnTGVKOVpPd1hxWEZxdVVpcG1tRlFUQWREdGVxaUhZb2dlS1lwNjBGakROMWU3eG44bElXLXJiOFFWTnE1RFM1dmxQdk9xYjByMDJjdjY0Z0VxUnE0X1ZSUTZjbi1xQlgwakJLX2NyLXlJVmhqLVpVTjZXOEJqVFhGdFlzbTdaQnJBaURJS05XeC0?oc=5",
    "published": "2026-12-20T04:40:02+00:00",
    "seen": "2026-12-20T06:31:44.799802+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages | Page 2 | Ars OpenForum",
+   "source": "Ars Technica",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdWxiQjlHblk3NkY4N3g2V0dBb3ZWOHJEZkltUVdkTk0zblhRSDNYWURvNlhZaWtpMEZlR0xOdWtPWHdkdVRUZnpLUHRyLWVnWXFxRFBZZHhtRWQ2a1p4cVN5VG93WGI2YndXa2lFamhOZnpkeXFWR0QzTUNTSVQxUXFldlltMXRZQmhmNkU2SlhxZTgyemdWc2wtbHdieUpXUFpISTVnaGtxTWZhbWNGX09jSEc4Znc?oc=5",
+   "published": "2026-12-20T04:37:36+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
   },
   {
    "cat": "nauka",
@@ -298,6 +982,36 @@
    "seen": "2026-12-20T06:31:44.799802+00:00"
   },
   {
+   "cat": "transport",
+   "kind": "redakcja",
+   "title": "Volvo Cars offloads factories in Chengdu and Ghent in struggle for survival",
+   "source": "Electrek",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOFVQZEF3X3YycG9TYnRyRU9vZW9zODdiUGhFbVJzS1dYNFBjNS1rYTdXZnZqSi15b0NrRlBHdUU0YTBfc0REeGdHWGxrLVRmU29POWRIX2xVbWFMNU1Ed2lkZHU3c1JHTkxab3d2dDFGcjVkZXdqbEU5WERMeVJjdWM2ck1LcmlhdzlycWtCMENsc3BNOS0yaWxMSXNNb0hZenlEb01oYzU0NWM?oc=5",
+   "published": "2026-12-20T03:47:00+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "OMRON Adept Technology",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwS2tJano1MG5pQnpJTG0xUExSVlNzdEwyNlFxYmFfV3RBblJ6OXplNFRfRHhsQ0YtSkY5SEQ5cjFRMUUtZ3ZDZ2kwYy1FOGN1cjdfWmE4UGNrXzQyNWo1U25JQU8?oc=5",
+   "published": "2026-12-20T03:43:36+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "MODEX 2026 highlights palletizing, including mixed-SKU builds",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTmV0MzFMYUx1RGZRbDNRVnBQNTdYX1psVU5JVktWRnNodkk4Vk12UDR3OVJzQ3NERzFLYjNPRzRLOEw1M1FLUXJkRjhkUDdLaV8xSHhfem1Wc2FQdWMwQmU4czZPd0wzM1JZZ08wa091TTJySzd1M3YxZXpnSXQ5REg3aHEzVVZZeHpkV0R5R3BMNXFXbjlhUHFsS0hsdjdr?oc=5",
+   "published": "2026-12-20T02:49:00+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
    "cat": "nauka",
    "kind": "news",
    "title": "A stunning breakthrough could transform video calls into lifelike 3D holograms",
@@ -305,6 +1019,16 @@
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ha19DaHhGWXhUbzh2bndqTjZ3bWRKQkZLSXNTTDQ5Zy1hcHU2ZC1xMlJMaElWRXFqMDNYVnA5NjFYNzNScEpiNWFNVkd4S1NxcW9hanJUOGFnc2wyRHFucm4wYWdaYTR6WUNXQXJRcw?oc=5",
    "published": "2026-12-20T02:44:53+00:00",
    "seen": "2026-12-20T06:31:44.799802+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "Packsize demonstrates packing of everything from iPhones to a Hot Wheels van",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLXpXbDFpeWhzelR5cjd2cDFWQVRlRkpKNHotb1RvQ0JTcHBwdEgxWjI3dFlJSGE0TUdKVHdTdUw0UHVXbzRGQWFqdl9rY3ZId0xSYkxOa1Q2NXp3bEM4SjdJV2xqMEJFUUUyT1lWbk42QlhnY3lDeDZFaVU1ckJiVGJqOFJjdHh5OXlMWDVtcWtkM2lvU0hHZmFuZTQ1bXY1Uks5aTk1eTF5Vm4y?oc=5",
+   "published": "2026-12-20T02:25:55+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
   },
   {
    "cat": "nauka",
@@ -337,6 +1061,16 @@
    "seen": "2026-12-20T06:31:44.799802+00:00"
   },
   {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "Design storage around real-world constraints, not ideal conditions",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxON3l0djlIcFp0LUxPWWdldlo4UGUyUDQ2ZkpIV2VwTTZRVmdGUVBrMlZHNjRzc2o5am51RzNmOVRrc1l5M3R6cXQxaU1xQzhQenJJMFhNU3FDSzQ0UXJwVHdnZ1hFT2xSSHh4aHFiU1ZzOG9aMXlRZE95bndrVjBhanV2TG9QMUtUTi1UUmZleXNxaFB2b2FodmRLUW44Zw?oc=5",
+   "published": "2026-12-20T02:16:54+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
    "cat": "budownictwo",
    "kind": "redakcja",
    "title": "Dusty Robotics introduces FieldPrint Platform Gen 2 for enhanced construction efficiency",
@@ -366,6 +1100,26 @@
    "seen": "2026-12-20T06:31:44.799802+00:00"
   },
   {
+   "cat": "przemysl",
+   "kind": "redakcja",
+   "title": "Quicktron brings modular warehouse automation to U.S. market",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNERnRjFrc3dGU2l4bHFFbmxKUlVVbVl3NXVFZ08tb183UDRlUmpWMjF5c1BMNFJfbTRTNm1IeFMwREdXeDliV3Q1bGVvZHVVWjc1WHM5SlFxSTAzMmlqYk9iUzFPVGRZZHdWNjJBMTEtNlFLVmNaZW0xcmZNMDlSaGF3OWV3b1phTG1XazFXbE5KUQ?oc=5",
+   "published": "2026-12-20T01:58:57+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "Top 10 automated warehouse developments of August 2026",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSEpCY21HZDN1X3B3eFZab3ZuT2ItSzByZFdiOFYwY19DazF0bDZBTjdEQnVsM2huTmVGY0Y2SUZiLTB5aEdnOUJ2alNYbzRxYUoyRFNvWDhXMUR3bl9BcEhvenBLT0FrdzFnQlNmR083Y0VYWnE5YkxnbHZZM3l5ejdkY01kVl9HbzBR?oc=5",
+   "published": "2026-12-20T01:41:10+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
    "cat": "nauka",
    "kind": "redakcja",
    "title": "Digital transformation together with eco-innovation improves company productivity",
@@ -374,6 +1128,16 @@
    "published": "2026-12-20T01:30:01+00:00",
    "tier": "T2",
    "seen": "2026-12-20T06:31:44.799802+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "Interesting Engineering | Engineering, Tech and Science News",
+   "source": "Interesting Engineering",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE93UGlETmFNZE1tUHBUeUpQYnl5Wkt6dXhvYTBuTm1nRzNlV00wbmlVOXdLNklORDJWOHRqZDBtQl9Hc19BRmxzUkl5MA?oc=5",
+   "published": "2026-12-20T01:24:59+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
   },
   {
    "cat": "militaria",
@@ -432,6 +1196,26 @@
    "published": "2026-12-19T23:45:14+00:00",
    "tier": "T2",
    "seen": "2026-12-20T06:31:44.799802+00:00"
+  },
+  {
+   "cat": "przemysl",
+   "kind": "redakcja",
+   "title": "Symbotic releases next-generation storage automation",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLXYyVTFBY0trSlcwZk5BMWVaSVk2dEFuMndobnA1ckVUb1VLWFdKMklsdTd1N3JRM0dfMWFxb1lLZXcwUVRNY3JoNDBXX0RvZ19KQVVmLVRLUmFCbk1HT19qYWY5UlE5SWVVRjBfeWdqeUtxV1VncDRHak5hbHRjcUdjTDk5RXhQNUF2Yw?oc=5",
+   "published": "2026-12-19T23:44:24+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "Past Events – Page 10718",
+   "source": "SpaceNews",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVFlQZGczVElLY1hYaFQzR0NLSjRDcHJqNzRja3V1UExKemVMOW1PaUNoYTBZR3BsWWZRMzBIbWtwMjlORFpfcTlCbGFUeHdrTVJtbUdMWWVrRE5BYU11VmhrUGRnQlJ3SHdtaS1WWnZ6ZEF2Q25fNFU5OElCMUJCUldwSWExcWVmd2Y2Rk1sWnlNU3ZfYmh3LVp4LWZtQTlBZ2R0Q054a2F2UGRRU3dvMlo1WVJ0UXB3dXZudDlSdUV6Wk9QY21KTXVRcFlfUQ?oc=5",
+   "published": "2026-12-19T23:44:19+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
   },
   {
    "cat": "kosmos",
@@ -568,6 +1352,16 @@
    "seen": "2026-12-19T22:16:09.929859+00:00"
   },
   {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "Classic Preview",
+   "source": "Ars Technica",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mWHQtOFh2ZndQOEVKUDlXd0gtZ2FmVzVjOXhicHZPNDZpVktVeFZyY2I2NFNYTzBVV3VfVUZqTnNmQjZkUnJnQWN4MkZIOUY0a0E?oc=5",
+   "published": "2026-12-19T21:46:30+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
    "cat": "przemysl",
    "kind": "redakcja",
    "title": "Brianna Wessling, Author at The Robot Report - Page 2 of 10",
@@ -585,6 +1379,16 @@
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaHhmOHhoUEl3cXd3eGJjZ0dfQ2JSbzRzd3BlaVBuS1lQbDBYYjMxbi1nZmZ0a01qUndWc3FoTmxRRkw5NmFPOGJ4bGtfcl8xd0ZTY2J3eE1xc1hKeUVxN0phTUxzZ2hScF9BdjRsNEt4MW1yNnRLNTdkQ2xtYUptMjVoa2E2ckMzVnZabjN6cE45czc1ZUNERGNmRWJVUVIzNG5oOGZBYVpqMGxaX0pJ?oc=5",
    "published": "2026-12-19T21:15:10+00:00",
    "seen": "2026-12-19T22:16:09.929859+00:00"
+  },
+  {
+   "cat": "przemysl",
+   "kind": "redakcja",
+   "title": "Driveline Retail, Brain Corp launch ShelfOptix robotic shelf intelligence service",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTTJoRVlDT1dQLUVqSGhweFluQTdfTTM1dzg1aF9EdXpXS2VKUDVWYjNZWTZFSHhCcXdaZjdralAyTElCal9mWGd4c2JmM0V0QzB5YkpoclY3SVk0clZJYjRvdUFxczBCX0Fqby1nZGJlblNQTFJXY0FDSjktTExYZEozZG9sMThwSUhCZ0xUUXJpRnItaFJSaGIzaEdfdkZRUEh0Qk9XdnNUXzNaN0RCb1BR?oc=5",
+   "published": "2026-12-19T21:06:29+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
   },
   {
    "cat": "militaria",
@@ -661,6 +1465,26 @@
    "published": "2026-12-19T20:28:20+00:00",
    "tier": "T2",
    "seen": "2026-12-20T06:31:44.799802+00:00"
+  },
+  {
+   "cat": "przemysl",
+   "kind": "redakcja",
+   "title": "ForwardX Robotics expands into Europe",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44QmxZdkZVa0RyWUVuZVVVMlp3NGFyYnIwaHowSThBa09zbmp4aGpEQ0J3ekhzdVdhUG9NWG5MZmlZUlZ3N0t3STZuNDYyMmxrcnlpekYwTUo5NFhJelJuWUc4RWZJdVhGWWRVZnVWZWRiNWRYVURjaA?oc=5",
+   "published": "2026-12-19T20:27:02+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "Brains news, articles and features | Page 150 of 150",
+   "source": "New Scientist",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51NDBMZDFJYTA0VFVpRWx4SzVqNUxqdnM1d3F3a0NlSFo2dWlta0JycU5lSWNLWHk4bmFUT1JuSDFoT1hXTGZsRFR2NVpMa1hDaW4ycEt4LU93UXJYWVRsTA?oc=5",
+   "published": "2026-12-19T20:26:04+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
   },
   {
    "cat": "transport",
@@ -976,6 +1800,16 @@
   {
    "cat": "nauka",
    "kind": "redakcja",
+   "title": "Age Old Question: Second task bar or start menu shortcut for a program?",
+   "source": "Ars Technica",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaFpBckxjck5sU21ReWNYNkZEWVQzWGo3NHZQaG5TLVVLSTU1dU42X3lGSTZZWElPbm1xZmdodUd5S05wazNXTGtxbC1QdkwtTzFoQkk3SGVLSE9ueXB3S3VsUC1BVzNIUDlYenhVLXJURFZWLUVwdXc4XzVSajFib3ZldXVMalIyUUl1dkxJNE5mWTZlV1ZocmxVd2Z5NHNjZTh3V1kwUXVYWU5laVRGVGVERmdBbDI4aXJCNTB4dmIwb2FHWUxSZQ?oc=5",
+   "published": "2026-12-19T17:24:33+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
    "title": "Jobs in Crawley, England, United Kingdom",
    "source": "SpaceNews",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9MRUdxZXdRc1UweWM3MVRJeDNPYXBrUE1MX3hfdzlic1QxaDNrSUg2M2o0eUcyNTVsM1U4NjZxUWlpb0JlY0RmaVhmNWtVNDVNam1wOUFKSUFDN2doc0RnN1lib3Y1WGxfaUhBcTllVi1kSlNnekhV?oc=5",
@@ -1130,6 +1964,16 @@
    "seen": "2026-12-19T18:32:18.547895+00:00"
   },
   {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "Gap gains 10% productivity increase with OPEX Sure Sort",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSUFlMVlfWEZFbnBGVHpZWE1jLVhYRlF5Um1zSEFrOGphcDlGUjZOSm12OHVmYUhuRTdmcEdGSVI1eHh4QTVMNkVONEx5SXowVW5QMWwydnk4NWw1bS1TU1RicTI2UzQ2QmN3TEhaNlhXNkY3RzZFazFRcWxadTBQZDNhUjBxWFdZbk15c3dLbw?oc=5",
+   "published": "2026-12-19T15:59:23+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
    "cat": "kosmos",
    "kind": "news",
    "title": "Satellite images show Fujairah port in UAE evacuated",
@@ -1147,6 +1991,16 @@
    "published": "2026-12-19T15:50:51+00:00",
    "tier": "T2",
    "seen": "2026-12-19T22:16:09.929859+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "Ameya Paleja - page 626",
+   "source": "Interesting Engineering",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9QUjVlOVA0eEMtMFB4YW1XNG1xQk82bnNndGlWWVpHMk5zUWVCZVFRTmI4d2hpSjdPMndmV3pYRFZSVVN2aDBxZm8wY1lLb1RHZTRLQVYxQkdBVms5a1U3S2JZRlF3TnRjb1FPejR1N0s?oc=5",
+   "published": "2026-12-19T15:44:12+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
   },
   {
    "cat": "militaria",
@@ -1186,6 +2040,16 @@
    "published": "2026-12-19T15:28:34+00:00",
    "tier": "T2",
    "seen": "2026-12-20T06:31:44.799802+00:00"
+  },
+  {
+   "cat": "przemysl",
+   "kind": "redakcja",
+   "title": "Seegrid ends Raymond distribution agreements, shifts to direct sales of automation",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc29FQUdoTmNxamljYlhyNEc4cnFNN0hkclVHTVMyRWVCM0JqbURVejJ0Q3d5WHIzbHhwSTM3VGhRNDBaeFpHbXJoZmc4LVlKUnJXMmhYVm1LelFoNVplRDktWXR1c21FcTlMWDZ3akpwUmVMdmgxU05TNmVYTkF5MlJDaEVHdUlFYnVuLUQzOFF2azdyWFRoS1RB?oc=5",
+   "published": "2026-12-19T15:27:28+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
   },
   {
    "cat": "nauka",
@@ -1542,6 +2406,16 @@
    "seen": "2026-12-19T22:16:09.929859+00:00"
   },
   {
+   "cat": "przemysl",
+   "kind": "redakcja",
+   "title": "Allient to show drive systems for mobile robots at LogiMAT 2026",
+   "source": "The Robot Report",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUkQ2T2s5MlhrZHJNb1VTbThUSFdwd21rRzVpdmlWUjhWbHJfZFdPLW1XRmxXcTFMVkJrUjUteko5NGUySTdZNmdFV0JDcTNFQWlDaEk5TTVmWnVvcnE3XzlOOWJkdzZocU42dkF4MW1yYzM2VTkzbVduMTNNUnpSb1BkN1JiUkdrR0Jva25KMVRkMnIt?oc=5",
+   "published": "2026-12-19T14:33:29+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
+  },
+  {
    "cat": "nauka",
    "kind": "redakcja",
    "title": "China’s electric crawler mower cuts nearly half an acre per hour by remote control",
@@ -1609,6 +2483,16 @@
    "published": "2026-12-19T14:20:27+00:00",
    "tier": "T2",
    "seen": "2026-12-19T22:16:09.929859+00:00"
+  },
+  {
+   "cat": "nauka",
+   "kind": "redakcja",
+   "title": "Jonathan L. Zittrain",
+   "source": "IEEE Spectrum",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQYUZXcnBhdW01REliWDIxa1RwS3ZaVFltMm1JS09aTGVRaC1oaTFZQWV1b1BYTXBZTk04N1paRnR4TU82SWRQVlZoYkNsU1FRcTVLYU5TdHhzVU82NFF5dGROUDVtZ01oWC1iQ0dXX2ZPUk5mdmVNdVM3NzlheV9IQXZFR2J1RnNFTkdFNzBZX2NBbTREMmNFMU0yNXBKTDJRNmFYWHZuSGlqcWVnYU9lM0loNmJJamxTSHQ5WUVhSkEzTFlRQnhIVS10UVlnRVl0Vy1GeDFVTFVpVFBaQzRSTVlKQWxZa0tIT1hobjdsdzNweFFlaG9yd3I3WjFyMzM0SGJSNzltZU91V2RCRWhreFFxazlVSk5UQ1FGczNqZE8?oc=5",
+   "published": "2026-12-19T14:17:35+00:00",
+   "tier": "T2",
+   "seen": "2026-12-20T13:29:44.584725+00:00"
   },
   {
    "cat": "nauka",
@@ -2834,883 +3718,6 @@
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWkZBU0t1NzY4akd2V3l1eUNyVnhoT2U0NDctVDA5SU1RUjRJTlRES0JhX1Jtb3cwOVJpbVJXV0l5Q1R5MFljUDJuNVpPd1hLaGJHd0xadWdMcFMxR3d1TFQxbEpvbHNiRy1fQ0VJV3RzMGNkckhzWUNWbjE0RG0tN1lIazZGTXZDZ3R6RXZyanR6WjZMenJuTEtOSm1rQXRhVzIyTTJQQWFrcERkdnNsTTFoTk92dFE0aHNpUUZUMTRkZnU3elE?oc=5",
    "published": "2026-12-19T07:30:04+00:00",
    "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "kosmos",
-   "kind": "news",
-   "title": "ESA names first ‘astronaut’ to fly on the Artemis I lunar mission",
-   "source": "ESA",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMl9SY3ZFVzFXcXFVSnRoTElCZnlJTWZ5azJJLWVpcFdRbkJ0bDdCaFk4WXZfMFE4dFBYTnV6amtCRENpYmJfOHE0VTZiWVN1aC1kTm1ZX0pnRXlyTHBoUVZVdmRuOGp1aTZvUkhtMkF1dlZwZFFyRFFqV05sMnhLSHN3ZHVnckVMWVA4TUZ5elphOTE2X1lObV9lUHAyU0xCVDRfUnZHcFNRdjBZVTlVd0dxUnVFYzFYQjRHaVZxNXZRRUJ5NXBkSlBWV1dvRGp0S21tbUdNTHMxend4dTRKX3VTTXoyRGI5NThqR2QxdS0wUQ?oc=5",
-   "published": "2026-12-19T07:23:55+00:00",
-   "seen": "2026-12-19T22:16:09.929859+00:00"
-  },
-  {
-   "cat": "militaria",
-   "kind": "news",
-   "title": "Türkiye’s Bayraktar TB2 sets record by surpassing 1.5 million flight hours",
-   "source": "سانا",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54djZrME9SOTRsOTJrNWhPN0w4QU5qd2h6RWRwa2dsQlhhZHV1c3BzLVlTVTE3UDNrMEN0NlhsWmUtbFhKZ2tld3RNQllHUGpLRkg0?oc=5",
-   "published": "2026-12-19T07:22:43+00:00",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "przemysl",
-   "kind": "redakcja",
-   "title": "Boston Dynamics to demo new logistics robot at ProMat 2019",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWEhjZXRVa2U2MDhtcjg5dzMyZzhTRnhDQUFhaHJwWGV2WnBvS0MyQ1BzODItUUpfb2dCWTB1cWp3YnJxcFdlMy14cGZPTGpVMllEczVjN3ZoUjZabVppbjg3dk1NUGZLRXJSZHhXZzlzU0pGLW9NN1Z1WFNIREVQOXZTX1JCRW9qSWozNjM5V25lYU40?oc=5",
-   "published": "2026-12-19T07:20:47+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T22:16:09.929859+00:00"
-  },
-  {
-   "cat": "*",
-   "kind": "pl",
-   "title": "Poprawią bezpieczeństwo wschodnich granic na koniec roku. Kolejna partia armatohaubic i wyrzutni Homar-K już w polskiej armii",
-   "source": "Forsal.pl",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQNEFWZW1OV0Q4UlUwdFFtQW44d3Q1MU5WclJOVGROSllCU0YzQWZSTUxob2VBQTJuaFRITFF0eU9McWVpM2Y3Ums4bkFtS2pNcEZsenM3eHplMzQyMERWRVNGWmtvVkIzODZocklMMWo2bzk0eGFiVUFGd2dPYVFxeUhPVHh4OERqYVRXMnM2ckRYQ0VIZ1pzVW9TbER2QTd2aFdqQTQ1d1oxT2FBQzNrMXEzZi0ycGpQNDRsY1E5eFBmY2Q5eXIzbGZtc2RHUW01OG5ZNVNHT0hLU0pGZm9kdmFaRFh2Ml9tX2RoeGp5UHY5LVBKNmN0X01oc3ZIcmQ0SjcxQ2txd19Idms?oc=5",
-   "published": "2026-12-19T07:13:51+00:00",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "news",
-   "title": "Georgia-BYU Peach Bowl preview: Bulldogs’ championship standard meets Cougars’ breakthrough",
-   "source": "The SkyBoat",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRUtxU0duSllwNGxSWHo3Qjhla3Etc0ZfMXdJR3FpZTVZYk9oLVpCeThLY3puVl80T3B2bk9STkQ2enhxVTctRkFpN09jbkkybWl6dVJWRWxTc1M5ZGExUjhzM2poaWlHbW1Gd2R4MWk1ZmlOTWlNUS1iWndCanhNVUpJRmtkQ0tZREtQSnBUOThHN1lLRjJwbDZWdkd4dy1aaWloeTRDZ081cUJteFE?oc=5",
-   "published": "2026-12-19T07:02:05+00:00",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "*",
-   "kind": "pl",
-   "title": "Żarnowiec bliżej uruchomienia. Magazyn energii zwiększa moc",
-   "source": "Trojmiasto.pl",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaFJkQllQZ1phRnNZcHRIVVp4R09BaEd5TW5WQnpXNHh5NWs4OFFfWkdtTWgxOTN5RlNJSE1JeFRiMXNicVB3UzliODFqSzhTdll0UVl6V1hRWmFPM3NNM1NkeGV3V3VQcGZ1M0JDLW1DdzNtb0Ywb3F0WTRzc0FpQWNfcVZ6cGhMOWpoTThMTHhWNmY0TGlpaGd1RlpSUmU2Wnc2c3hybw?oc=5",
-   "published": "2026-12-19T07:00:00+00:00",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "przemysl",
-   "kind": "news",
-   "title": "X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Embodied AI Models",
-   "source": "Pandaily",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSnVEM0JDakh6MzRNTW9yb2Y1dWRuYVdpUXpUNk9vSjJfUU81T1ZTVjJpVTRDZGREalhzb2Z1M0k2dVM0MUN2NlU3STd2S0xoeXNJU1A1WEpKclJWYlRuaDNmOXowTG9tU3k4bjBpdXpwRUctcGJYNzdSaVVGY2FnVnNFdUdwNEE?oc=5",
-   "published": "2026-12-19T06:47:02+00:00",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "przemysl",
-   "kind": "redakcja",
-   "title": "Geek Plus Robotics",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81SDJ3OXZGckZ6SWl3OHgtalBTbUNiTmcxVUgyRmVzdEtQUGxXTXpEWEQwN290YVU4SWt6M0NWXzRtSGpkV1pHemJ3V1FsalVnNWpMWVdOSUhlZTF5Umlz?oc=5",
-   "published": "2026-12-19T06:41:56+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T22:16:09.929859+00:00"
-  },
-  {
-   "cat": "przemysl",
-   "kind": "redakcja",
-   "title": "Vecna Robotics",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05ZnNJRGxrOC1uMFZmaW1FWVN2UTRQRkVPeGNJOVVOZEQzaHd1dlYyNDlQMmhmTHlvSjQzcmR2cUcyYVZyRHdJOWdHTkVRZG9GeERhTUEtcHlGdw?oc=5",
-   "published": "2026-12-19T06:41:22+00:00",
-   "tier": "T2",
-   "seen": "2026-12-20T01:09:48.246464+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "Four decades of fieldwork uncover 79 new fly species in Costa Rica's tropical forests",
-   "source": "Science X",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYXlDRTAybVVrS3FLb0V0bzFuTUpXYURmbGVHU0t0U1hBZW1qQk10a3BiNEZNa3J4Y0t0R200el9EYjd2RUR3ak0zNjhfUG9TbzBSZWF1Uk11S1AwTTNiN3hTSVVKYXhJRDFURG5ITVpMZ0lJQXpNSG1LeGRkbUpqeWNYbEY1VHfSAYcBQVVfeXFMT2F5Q0UwMm1Va0txS29FdG8xbk1KV2FEZmxlR1NLdFNYQWVtakJNdGtwYjRGTWtyeGNLdEdtNHpfRGI3dkVEd2pNMzY4X1BvU28wUmVhdVJNdUtQME0zYjd4U0lVSmF4SUQxVERuSE1aTGdJSUF6TUhtS3hkZG1KanljWGxGNVR3?oc=5",
-   "published": "2026-12-19T06:38:39+00:00",
-   "tier": "T2",
-   "seen": "2026-12-20T06:31:44.799802+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "The invisible carbon under the bamboo grove",
-   "source": "Science X",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5XUjFBTlRLMGVjdHd4bHZDU1AtV1QyRDliSzVNbE5XRVNLcnlCQmtETzZZVjV5Q2ZSS1FyMmdFdmI1UG90TTdxUUZ5emRsa2VPaHhzbzNsN3R3UzZxbDRPN2l2M3ZPaWxlNi1PQ0U0bXFydGw3R3pXWE9pMEPSAXxBVV95cUxOV1IxQU5USzBlY3R3eGx2Q1NQLVdUMkQ5Yks1TWxOV0VTS3J5QkJrRE82WVY1eUNmUktRcjJnRXZiNVBvdE03cVFGeXpkbGtlT2h4c28zbDd0d1M2cWw0TzdpdjN2T2lsZTYtT0NFNG1xcnRsN0d6V1hPaTBD?oc=5",
-   "published": "2026-12-19T06:36:42+00:00",
-   "tier": "T2",
-   "seen": "2026-12-20T01:09:48.246464+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "Under their wing: The human 'mothers' who led an ibis odyssey",
-   "source": "Science X",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE52blUycE5ySkM3VVM2YUV1akQwd1JOVVlXU25SWkstbjE2LXBidk9HOGFsejd5eTYxdDlkdVJiUjBJZEJZUlE1bzBpNmpON0N4VzNsSVNNTTFCbGpxNjk0VG9xSTBaSEsxd1I2V2FURjBwd1o2b2JVTTVZQi1KLUXSAX9BVV95cUxOdm5VMnBOckpDN1VTNmFFdWpEMHdSTlVZV1NuUlpLLW4xNi1wYnZPRzhhbHo3eXk2MXQ5ZHVSYlIwSWRCWVJRNW8waTZqTjdDeFczbElTTU0xQmxqcTY5NFRvcUkwWkhLMXdSNldhVEYwcHdaNm9iVU01WUItSi1F?oc=5",
-   "published": "2026-12-19T06:36:41+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T22:16:09.929859+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "MBARI technology tracks how ocean predators respond to El Niño",
-   "source": "Science X",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVzg4S1JyOXJvTVZob2FSOVVyMGpOUzcwR2M1ak8zcE5pLWE5TWo2WlJ4OVpvVjFNb3ZRVkNyOFJkNGFiRVBaZ2JydUZoRzlZNThLSHFZa1FVd3ptZTZaSm9iWG9uS3JsQ3p0SmFMeFctZTQ0aElOdE9pTWxCZ3U4T25QNHhId2MzWGfSAYoBQVVfeXFMT1c4OEtScjlyb01WaG9hUjlVcjBqTlM3MEdjNWpPM3BOaS1hOU1qNlpSeDlab1YxTW92UVZDcjhSZDRhYkVQWmdicnVGaEc5WTU4S0hxWWtRVXd6bWU2WkpvYlhvbktybEN6dEphTHhXLWU0NGhJTnRPaU1sQmd1OE9uUDR4SHdjM1hn?oc=5",
-   "published": "2026-12-19T06:36:41+00:00",
-   "tier": "T2",
-   "seen": "2026-12-20T01:09:48.246464+00:00"
-  },
-  {
-   "cat": "militaria",
-   "kind": "redakcja",
-   "title": "Submarine canyons threatened worldwide",
-   "source": "Science X",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdmpCSzJzVEVZRXYwTUJjdk12cDRLZEFtaGZwQ2JqNHpzbUNzUmJEd2dIRl9hZFpFanJmSHU3SDVpWjlvdDdlN2V0U0VDN1d1QWVSTFBoZk5QNzJ4UVpIakYzdU9NX2wzRFgtQmxyUlltYXBncGtUcTliQ25iZ0dRODBCeVo4aHZJ0gGIAUFVX3lxTE52akJLMnNURVlFdjBNQmN2TXZwNEtkQW1oZnBDYmo0enNtQ3NSYkR3Z0hGX2FkWkVqcmZIdTdINWlaOW90N2U3ZXRTRUM3V3VBZVJMUGhmTlA3MnhRWkhqRjN1T01fbDNEWC1CbHJSWW1hcGdwa1RxOWJDbmJnR1E4MEJ5Wjhodkk?oc=5",
-   "published": "2026-12-19T06:36:41+00:00",
-   "tier": "T2",
-   "seen": "2026-12-20T01:09:48.246464+00:00"
-  },
-  {
-   "cat": "kosmos",
-   "kind": "redakcja",
-   "title": "Rocks found by Japan's lunar lander help to reveal the moon's mantle-crust evolution",
-   "source": "Science X",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE55MkVCRWtHZVBKLVY3ZlJKUTJ1Qm5LRlgweDluNFpDeFFJUDVVRWVJN012d2Q0aFF5LUtSNHVlaW5BbUZ5ZkRtcnhZUUIzNXg2MjlhQkZ4MVp2a2JQSjc1Z1Ztak5QU3k5a0JUdGpqd2RjS05CTFJfMm56OC15Z9IBfkFVX3lxTE55MkVCRWtHZVBKLVY3ZlJKUTJ1Qm5LRlgweDluNFpDeFFJUDVVRWVJN012d2Q0aFF5LUtSNHVlaW5BbUZ5ZkRtcnhZUUIzNXg2MjlhQkZ4MVp2a2JQSjc1Z1Ztak5QU3k5a0JUdGpqd2RjS05CTFJfMm56OC15Zw?oc=5",
-   "published": "2026-12-19T06:36:41+00:00",
-   "tier": "T2",
-   "seen": "2026-12-20T06:31:44.799802+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "To speed up muons, scientists have to make them sluggish first",
-   "source": "Science X",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMYkhyOFk5M1dXVm92d1M4eHNtUTN3Qm1Qd1FKU2NFdGNtblp5TWpmcHB3bzA1M0paUmpHYVRIUUFHa180ODJkYmY5TV9EdTFVRWg4WHdZYWFKS1ZwRW5zTnBGR2h0Y01icnRBN0gzWTFpSTcyV19j0gF3QVVfeXFMUExiSHI4WTkzV1dWb3Z3Uzh4c21RM3dCbVB3UUpTY0V0Y21uWnlNamZwcHdvMDUzSlpSakdhVEhRQUdrXzQ4MmRiZjlNX0R1MVVFaDhYd1lhYUpLVnBFbnNOcEZHaHRjTWJydEE3SDNZMWlJNzJXX2M?oc=5",
-   "published": "2026-12-19T06:36:41+00:00",
-   "tier": "T2",
-   "seen": "2026-12-20T06:31:44.799802+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "A new farming solution could remove carbon dioxide from the atmosphere and boost crops",
-   "source": "Science X",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdWR6VVFEbFIzM2Z6Rkt3c0llcXVJdEJnNzZEVlROUklZeEpOcW4zemtVOEFUOEhLU1Z6TFdmMmcxb1Z0NjhPYXJhRk01NHVPRnlMVDIyZXdac1ZzMU12OXdJRVFzSjFySjBXMFNFQ0NPdHZrNzN6OVNCSFNpaVI5S2gwckZ6Zmk0dHdQbTFR0gGOAUFVX3lxTE51ZHpVUURsUjMzZnpGS3dzSWVxdUl0Qmc3NkRWVE5SSVl4Sk5xbjN6a1U4QVQ4SEtTVnpMV2YyZzFvVnQ2OE9hcmFGTTU0dU9GeUxUMjJld1pzVnMxTXY5d0lFUXNKMXJKMFcwU0VDQ090dms3M3o5U0JIU2lpUjlLaDByRnpmaTR0d1BtMVE?oc=5",
-   "published": "2026-12-19T06:36:13+00:00",
-   "tier": "T2",
-   "seen": "2026-12-20T01:09:48.246464+00:00"
-  },
-  {
-   "cat": "przemysl",
-   "kind": "news",
-   "title": "European Robotic Arm moves for first time: ISS Russian EVA 53 - ERA - NASA TV coverage part 5",
-   "source": "ESA",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd2M4TUpCOUhvVTBEdU9JUkNyZ2NfaGsydUd1QnRnQ2JSUW1ha0c1MTdISGlLYVNudEdlRU1sZUhESlJCam9MSmh6YmNxbW9WeEV1MHJ4UWxNMGpXUEVHZ3RuTGViclBLLWFpWTVfX2tiSkl0TXdvLTNPM1YxQ0ktMnJ2ZGxuNWFXVFU5RVZaTlQ4TGtia3N4YU1ybFZyWXNXZHdseG1QTmNnTmRhNDlRVjROYW1UQU5y?oc=5",
-   "published": "2026-12-19T06:32:46+00:00",
-   "seen": "2026-12-19T22:16:09.929859+00:00"
-  },
-  {
-   "cat": "*",
-   "kind": "pl",
-   "title": "Nowa broń Putina. Pocisk umożliwia atak na Europę strategicznymi głowicami jądrowymi",
-   "source": "Rzeczpospolita",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSS1CcTlrblo4a3JBNF9kc2hCbWZvcXRNdHh3NnZzMHBFaHJmbXdybTdwMXhIV2pnRDZCd1Nrdmg4OW9aX2RtSzJlbjVhMnM2WDByUUV4VXVLcWxEVWlCR0Z1MjR3NC1Sc2RWRHlNVjBsUVZteWFRRTdVSEE2RGc1bWxPWU10R19CaE0wemNwUEFUT3BTSWlyanA1M25hWkJLWUxn?oc=5",
-   "published": "2026-12-19T06:26:00+00:00",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "news",
-   "title": "BYU Picks Off Indiana: Bear Bachmeier’s Breakthrough Game and Other Random Thoughts",
-   "source": "College Football News",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYVVkUXlwSzBpTHJpdjB6OU15Rm5Kb2dSclpvWXdMNVBDazJkeGpIM3daNjRfaTY1aE1IZ2FGREhlcGRnUnEzV21EbVNBc3luYVlRSEJHSkk1U0VoaGRUeTlkeXFCcUNHVmVmVVh1VDZMcXpuZGhmWFJQTlJPdjZ2ay00TkFiUQ?oc=5",
-   "published": "2026-12-19T06:19:47+00:00",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "kosmos",
-   "kind": "redakcja",
-   "title": "VIDEO: Insane Engineering of Mars Perseverance Rover",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNF9id241NU50N2JWY1ZQZ3hqRUVwUjB4ZmozaDV5WjkxY1BIc1p4QlFURnpKTy1SM1RKOXBuNzREM0RZWGlRTk40NEEtUDAzaFNacUlIclpxclpWZjBvWUxpU2REV05tZE52d2g3NVRabWNEcElxcHc1bVdHcDJRbUZRTGNiRm1fX1pr?oc=5",
-   "published": "2026-12-19T06:16:03+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "Exotec opens Imaginarium, its new global headquarters",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORkRyd193OHhaT0VWaDQ4NGstSWdURFRIdl9rMFVzNVhqem9fa0VmbDdROVVXcW01bTZsU2ItSUtEcHdSUUJSSTNFYlRQVi1FNFRadzNWNWd0SGp4amQxb0xMRGk1dkY3SVdxT2QwdlNBeE14U0czeEZMLU9NU3l2SXB5RmZqZkE?oc=5",
-   "published": "2026-12-19T06:08:56+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T22:16:09.929859+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "Login",
-   "source": "MIT Technology Review",
-   "link": "https://news.google.com/rss/articles/CBMilgVBVV95cUxPcGJJUjVNN3NpSnlfMFRBZUstdTA4UDRhZzdpQ0xOR0g4bXU4SWktSTdWMWdCX0JqS280U0podjV5ejY2cEE2S01WSjdreHZZcm5QVlZHRDUxdWp0VHk5Yk9aVUg1UVFVOFlYUFl3MmxYSUFSMmFjdlBONDEtR29lMXBBM3c5YVZBOVctLVoyaS00ejlsbm9sYTBTaDM1eGxWS0c2WWhfREZ3N3R3cWtwNnFhc1ZoWkFnajlHTm9XZ29ReFVFNl8wZ0RNNDVJOEZqMGpTT1dIVmhMdnBFVjRHamFoN1BaZzdhWC1tVU5kUElmdlcyLS1Cd3dsM09SekJvNUpqb2FTdXRySWFzTFFjaFVMV0xLTVJlNHdjMndtYklSdGlGZkNwcUt2UEQ0dlRRX1RFbnhKd2pacDdwR2NVVUpmelpCZXdfRzMwQmNXcjB0V0VPOFJpTGNOYUx4MGFESHhkSTUxazlVZTItdHhYTkRPdlQ5ZHozeTE1NC1DcV9ERzQxY1M4dGI2dV83d3c4OEprTS1nd1BtSnBaNkNNZ1NCbTNlU1JsWU8zYlZ0TmphTUplQlFYdjJ3dkFYYjdTWnl4d0gwallNeGFZT0JJc1BsNmtLdzU1YlBkV0REdk44SXN1V2ZKSkVaOVdCVDhaX3RLdFB5X3l6V2N4TjNEZkpjbVE1QktTY3V0OHhmcFZxaFBaZTdVcDBEWFhzZnhEbmI4X0RWbTItTGFBZG9yVVVhUWpqMC1mcTQ2LThHVVZEZjJ5OTJnY1I5QkFsb2t3SzFDaEE4NWItSWp3bDJnUFJkTHl5YkJkaEIwMlhXeldqUEdoM2N1UVhHTmxzc1JRRGxvUnIzR1AyYXZ4ek5rZDhqSXBHUQ?oc=5",
-   "published": "2026-12-19T06:05:52+00:00",
-   "tier": "T2",
-   "seen": "2026-12-20T01:09:48.246464+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "The latest mathpocalypse drop is a new low for responsible scientific disclosure",
-   "source": "New Scientist",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdTkzOGo0bWRFVlBZaVJFc2RWU2JOLVBnYTlrREJlWVBvVFJGejRpaXZUNXZBS0xfQVpmSzdySTV0VVBFUHFQSEx0VHVoak9Bc1lqTmh0d1c2NG1rS3ZpZ1UxbnV3UHFHbkhmYkVvbGV2cUF2Y2h2cUxhMzUxbm81ZXYzelo5SDl4UXI2ZkJFQkRIamxZOEVsS1JwamJQeFQzckFIN2JPUzJNdXoxaFo2eUZQSmN1YW5Rd2JQYWtTaXNEQlVw?oc=5",
-   "published": "2026-12-19T06:03:15+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "kosmos",
-   "kind": "rss:nsf",
-   "title": "Starship Flight 16 duo move to Pad 2 as Booster 24 completes first tanking test at 39A",
-   "source": "nsf",
-   "link": "https://www.nasaspaceflight.com/2026/12/starship-flight-16-pad-2-24-completes-first-tanking-39a/",
-   "published": "2026-12-19T06:01:22+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "przemysl",
-   "kind": "redakcja",
-   "title": "Top 10 mobile robotic stories of June 2023",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vdlE1YzNMTDVqT3Q0dTVTelliMnh2SW1zbGtuLXhZaU9wa1pyVDJiU2k4X0pNM1B4NjU4MmtHSlRBaS1IMVM2WkFZUXY5dXlDNnJzTW94U1lRY2plNF9ibGJfX2owTmY5MEQ1dEVoMXNYelk0c3ZlVW5kN0toZjQ?oc=5",
-   "published": "2026-12-19T05:49:58+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "Aslıhan Balcı - page 177",
-   "source": "Interesting Engineering",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tNVowTWVBUm9JZFlKTndfc1RHcF9QM2xQVlpHcFp6VVBUWW1ZcVdIblAtR2lMV3h3a0E4dURfNFU2SklrZEoxdndpSndJWGVDVUdvbElxeXVaMUJCY2RKeUxiOXV6N2dLMWdDYW02Yml2Zw?oc=5",
-   "published": "2026-12-19T05:48:41+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "OneMed automates healthcare fulfillment center with TGW Logistics",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbU5PRU1aQ3VQamVzclFWM3FHbEttTHF0SUJyMy16Si0yVXdhclBRcjRuUXl0NDRzMTJ2U2MzWHk3ZmYyZDBSaXJlaEt6Z0ZhT0o3SngtTWozSE05R01WYk1nOWVaeHR0dDR6MmRjNnpneVJWTnFyYm1vSFZpc2JLSzFxSjFxeXNDWm9raUFHSEdkeFM5aV9R?oc=5",
-   "published": "2026-12-19T05:47:10+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T22:16:09.929859+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "Page 4 - Deer — Research News & Scientific Publications",
-   "source": "Phys.org",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBXd2N6SWNCN0VfRzU3NEJaOW1RU1RhQm51TG9OZS1FLVNpb2ZwYnk3d0ZZb25YS280eHJiRHltMEFNUGhQZXZrSmp0ZmhPMDJya19QQjJCZ2tWRDd4dGg1c2l0V3BzQmVfSEdtci1nZGxXV2lnUUEwSWJHQQ?oc=5",
-   "published": "2026-12-19T05:46:30+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T22:16:09.929859+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "Page 39 - Vertebrate paleontology — Research News & Scientific Publications",
-   "source": "Phys.org",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yTVlMTVJXNnppaUlOR1VyOFhXWVgwbGhmWVpEekpvMnBmakcwempnMXktcHdNLW42dWY1RDh4enhCNFJObGN3UGlWLWw0R2UzbFozLVQ0Tm9ISlJvSlFvVmxvTFZrLTBNaF9wWUNn?oc=5",
-   "published": "2026-12-19T05:46:20+00:00",
-   "tier": "T2",
-   "seen": "2026-12-20T01:09:48.246464+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "Page 2 - Orogeny — Research News & Scientific Publications",
-   "source": "Phys.org",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8zcnZlcFZHWWszZ1pLdU9nOG5kWnNjZkVhZE9nUzBvT2duSk5IcnR2V2FKNms1MzVrV0c0ZVZYbmRyMnB3c0R5OXA2OVoxd1FJV3lTWUMwdw?oc=5",
-   "published": "2026-12-19T05:42:33+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T22:16:09.929859+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "AutoStore launches CubeVerse and AutoStore Intelligence for smart fulfillment",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbG03LVo0VEtlSi1HbFY0Mm1aYkxNRlJqNlZWN2kxZXE5bTQ3UU1GQ0dWMExlSk5UbEV5SS1mRjFvdGJUWmxUaGlKZTFWa3VMbU81aHB4OW1fcVpSYjFndDlqOHQyMHUyVTVFMXI5VEd4a3pmNV9RX2hLRjJOb04yX0daWEtHUW16bktUZGZhSXVjTXMwTVE?oc=5",
-   "published": "2026-12-19T05:30:52+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T22:16:09.929859+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "VIDEO: OTSAW LED UVC Disinfection",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UOW54ZHllNEhXSnd0a21vM21JN1k3c1o2RFVJT3g3VlVZYkpvU1NMMzZZTlBmYWF6b3hiYkoxT0Q3QWNDRzkyOER2WW1fSzBBQmpOc3BqdG9yV0lVZlVVOGtnNi1ydU5KekxHVWlMYUZaQQ?oc=5",
-   "published": "2026-12-19T05:23:36+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "news",
-   "title": "How The Famed ‘Attention Is All You Need’ Breakthrough Turned AI Chatbots Into A Huge Bonanza",
-   "source": "Forbes",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPcGZxZkFWNi1JTVJjcHkxZHFTTWtUSUFPU1NacnliWTN4alJVd0J6V3dCR3Q1eG5RcUpsYjZGVlNyRmI0SnozSkp1dWJEVndzTXpMenNVdEhMUUt5aWFjZFZ5M2lIR3djSHhkMl8xazFnU2hKalhHcmpVODU3MmFmeDB4ZFRHeVdRbFRuWFNjMkVTcFk4RUdwVjdEMnpFZDh1bkhrSGlhZFVhNUNoTFdGY0tlblZJMWkxS29EeWZvVGo2eWE4UkV3bzk3VmxJLUZsMzNsVGMwUktOZUE?oc=5",
-   "published": "2026-12-19T05:19:18+00:00",
-   "seen": "2026-12-19T22:16:09.929859+00:00"
-  },
-  {
-   "cat": "kosmos",
-   "kind": "rss:nasa",
-   "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-   "source": "nasa",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
-   "published": "2026-12-19T05:05:00+00:00",
-   "tier": "T1",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "przemysl",
-   "kind": "redakcja",
-   "title": "Carbon Robotics unveils new robotic LaserWeeder implement at World Ag Expo 2022",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa2NDSTRiWVVueWtEUnd6WEtLZ0ZfVVUtTDJkY2JUUGk5UUI5Z29lU0txUU9GcjhyRlgyRXJlcFBhanoxVU8yVWpFMFNGR2JYaHhtcDZUNEtRR2ljbG5aRlJOOGN2Yll4Y1hFYjctbkVhOUtMN1IzRGk1WlN4UDJOT3I1U0hNU2M5VGZpd1FIclYwRnNsNUw3b1daQTlIWG4xNnRKay1GS0ZMRUFYTTlBUg?oc=5",
-   "published": "2026-12-19T04:49:33+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "Savioke",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZbElGLWQtTVY5R184cmttRjN4VlpKVDRiQnJfQXRTNVhwcFRHby1xRmJfMG14NUQ2ZWU1eVI3VGZ2NjB5WnpSVHdkSVFBSzZ1?oc=5",
-   "published": "2026-12-19T04:47:13+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T22:16:09.929859+00:00"
-  },
-  {
-   "cat": "przemysl",
-   "kind": "redakcja",
-   "title": "Peak Technologies partners with Jacobi Robotics for mixed-case palletizing",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMDc5TUdwM3B5UU9YSFc1UmRobkd0cnpwSEsyeE5UUEdaaG1xS3VmWHh2Ry1VZ3lMTy12X2dwOHRIU1E5aHVMMmJENGxZUW1rd2hjdFlUVzZxLThUSHB1eU9wQ3U2b0QxakgyQ0pYS1NlekhnVG1HR090eHYzc2JrbzZKX0R0YzZGVGctZUlpcnZ2eUN5NnlBWUV6aXJidw?oc=5",
-   "published": "2026-12-19T04:46:54+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "transport",
-   "kind": "redakcja",
-   "title": "Slip Robotics raises Series B financing for truck loading robots",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQWx4WlFFMVdrSEhEMFliNkVUSk5ORTFaQmtqVG04LU1XTmxpV1ZSNm9Yd1YzMGRHU2FrdE4tbnhEN2VrQXdKck5mOW9qajVTUzhoZHN5blBLMlhtTGhSODVmVS0xNE40UzVGbVZtZ183c0h3eVRTS1NoMG4xa3J1dXpfcUQtZWJnOHU5cVg0WG1tbWtKU0VCUzlNR0U?oc=5",
-   "published": "2026-12-19T04:45:29+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "How Stoecklin Logistics enabled Grupo Bimbo to modernize its logistics infrastructure",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOTNfeEI5Rll2UFAzb2pyd2l6VndINm1qSVlHbW5SdVE4ODZhU1VrR2JRYnN5SUhlX3M2VEkySElCZ0NBY1M1LWtTUzRHd0JvWFI0NHM4NDFHbTFtcWdraFoxV2tNYU1PMDJ4cnRDZlVuRS1FR21NcWE2SFlhdU9nVFZSQzdhanpKeGpSTzlsOEZhV3RjUldlQ21nTUwxOHJ3SWVxTTZFLXpDZzcxdktV?oc=5",
-   "published": "2026-12-19T04:40:22+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "PBS station learned “important lessons” after losing access to 50TB of data | Page 2 | Ars OpenForum",
-   "source": "Ars Technica",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZmM1ck9fSkcxT3lkOWtCUm8zTkR3ZFVuZWpGbGx4d09DbkJkWHdBS01IeFprR1Q1ZnNnajVpZ2hxTXNmdGJhVGhrVDFKcEdoaWtZbjJDMFowbWI0ZjFoeWdmcVYtRUo5aGFWRU9ZMFpqZU0yQkltZl9YdnRDSzJNdklIMjVsaHVOVVl4QWZJRW4zUFVrdWdhRUNsb0F5czNPeFgxd285LTFOVlZITXJpSFdlbXJnellYOTBmaXVXQXduYzRKRnBNN2QtYV9rUWRGSWROY0h2SmIway1Q?oc=5",
-   "published": "2026-12-19T04:31:04+00:00",
-   "tier": "T2",
-   "seen": "2026-12-20T01:09:48.246464+00:00"
-  },
-  {
-   "cat": "przemysl",
-   "kind": "news",
-   "title": "Beijing Humanoid Robot Innovation Center Launches \"Symbiosis Plan\" with 3 Billion Yuan in Resources Over Five Years to Support Embodied Intelligence Ecosystem",
-   "source": "BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YeVZBWGd0U2lPSXlRVF9mQ1lON2hiTWpaZmxhN3dHUGlqaXJRQkI4WWRrSGY0dU1iUWZqOFdxcWZHZDgxT1VwWGVnYXZsMHVURXpnN0JCMkNPM2NHNXpSYzZqald6bzRpSHVvUDNhS0hSQ2R4VlE?oc=5",
-   "published": "2026-12-19T04:25:00+00:00",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "Nicola Dixon",
-   "source": "New Scientist",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14a2hVUEFTbFpZMEtkUDdUeFFOWmdUU3M2Tng1c0doVFgxTWQ2VU1kZUFxb2haanpTUVU0Zy15Q3JibmUyaUJodUNaREY2ODNRWWtISldmMm1hUVN0d1F5OUhkcWdhUms?oc=5",
-   "published": "2026-12-19T04:04:02+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "kosmos",
-   "kind": "redakcja",
-   "title": "Space News: Latest News from Space Exploration and NASA",
-   "source": "Interesting Engineering",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kTS1vRGFLVDhlQWVBWkdPNEdVOExEZFdvZlhaSEF5QWdRT0N2aXVORGU0aVpIMHFWVTlKRDNnRy1ieWppcXZkWTRFa3ZlU0hMTEE?oc=5",
-   "published": "2026-12-19T03:58:26+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "rss:ie",
-   "title": "Anthropic restricts Claude’s research capabilities to slow advanced model development",
-   "source": "ie",
-   "link": "https://interestingengineering.com/ai-robotics/anthropic-claude-restricts-llm-research-capabilities",
-   "published": "2026-12-19T03:49:50+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "ai-it",
-   "kind": "redakcja",
-   "title": "Anthropic limits Claude's LLM research capabilities over safety risks",
-   "source": "Interesting Engineering",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcEtGWkZrcnBodmt4TURpTDRSNDAwYUpPMktZUXJPNmx1SmVHekFROWZPcG9TSkpwNVhDYmM2eS1JeWpWWHhuWGJKUTdZVkdBcWx5dHY0NWMxTHVzQk82dWJMTDA0MldRVk5yQ3c0cGFVRFhzY2E1aGRLYnIzMEJxcjJKd1JXT2ZtZkIzR0ZYZHl0NlZ2QlBXUHJOdTBzX0xq?oc=5",
-   "published": "2026-12-19T03:49:00+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "przemysl",
-   "kind": "redakcja",
-   "title": "Built Robotics",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DVlNsNzF0UWhtZTJjVWJkTXRjbmRTb1h4czdNaXZGLXM5VzJUNTREdEFwTjhUdVdFMmg2dDZvc1J0MTV0RHAwd0hPUGVJUnhlWVRqT2MwTWpWdw?oc=5",
-   "published": "2026-12-19T03:41:15+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "news",
-   "title": "Scientists Discover Two New Howler Monkey Species in Brazil",
-   "source": "GOODNET - Gateway to Doing Good",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVjMzdW45VHJ3MGxrTEZhTE9BbC1XVkd3MnlWQVA4XzhHOWdDX3pWczg0QjhfTkFFYng4YWRFMFRvZXBVd2I4VTh3LTItSk1xQVVvS0ZzNGhOU2xueENmdGRPOHNHdGhMQ1F1dUd1bng4a0VULXpKUjJlbnpVU3lCdnVGaXJlVG15YU1nTURyMlh2VmFDakE?oc=5",
-   "published": "2026-12-19T03:34:52+00:00",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "kosmos",
-   "kind": "redakcja",
-   "title": "NASA readies first orbital cryogenic propellant test for Moon and Mars fuel depots",
-   "source": "Interesting Engineering",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa255UHFucHZreWVzUzVYcXBzNVVYX3J4aFp4V19KQlVzZnNzLWJOclRsYlp0MDJ3WFAxM2lTZmVONkE4QkdoUWFaREtqZVVaZTd1aGJ0blROUGQxd21GSTk4U0xxY3VpeGpZa3FJM3FIcEVSbmpwczRNZS0xYjNmOWVuTzY?oc=5",
-   "published": "2026-12-19T03:33:00+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "news",
-   "title": "Congressman Yakym, Colleagues introduce bipartisan bill to expand seniors' access to breakthrough medical devices",
-   "source": "www.giant.fm",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZkJyWEkxV0FkVndCbWt6VHBBTThCU0NBeGtPZ0JSUFBEQ3MwNlVBV3FCQUxycENOd21KTE04ZFVSMUhWbnZLaEV4QXFCYlZub1lJUHA1UEtfWmhHX2VNLTI3UW5Nc2hLYTFuc2hkM3FxdExPcmdYbVNiTDY5NHBGcWFWT3ZNZnBvSjBXaUdXSm5oMFlsVE1QRVdocFNrNVJKTVo2eTBQTUNLeF9SdElDMkpUelRhTWJEQld2UERBa0E1MmtDNlFfUzBKbUREQ3ptUWctTWVmZmwwdlJMbjV4YWVwOGVYcENSdS12Sk04OXd0NFF2WWY0Rw?oc=5",
-   "published": "2026-12-19T03:23:10+00:00",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "kosmos",
-   "kind": "rss:nasa",
-   "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-   "source": "nasa",
-   "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-   "published": "2026-12-19T03:21:02+00:00",
-   "tier": "T1",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "ai-it",
-   "kind": "redakcja",
-   "title": "OpenAI models write software for unfamiliar chips, hit 97% of peak speed in 28 hours",
-   "source": "Interesting Engineering",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbzVCQ0hlQUp3a2JfYnN0c1dpRUJiNl9ZcG51akhnVGs5SjR0RTY5QVVQS2pJMWJVMVJHT1VmWENpQWZFU1ZOSjE0M0VNUE1oTTVrMzgwbWpObThfX0stQkJOOWxPZFFpV3MyT0VLVGpMYTBhVXVFTDhtSnhROTl6OTJ3cWVfQnJmTWdIZ3FWckNzM3JidEFUdkFrVEhoMGxhSTROVA?oc=5",
-   "published": "2026-12-19T03:13:00+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "- New Scientist",
-   "source": "New Scientist",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sbmFfVGxKVzQ1UnFHd0JkLWNDRTIybGQ3S0ZVSXR2aGFhWTJDSGJ5eHlNb0FiR0JSVlNMYzJQX3ExX0pZZEQ0OUZRVVlPSzZJVTZuZzI3VHNueWliOWc?oc=5",
-   "published": "2026-12-19T03:03:16+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "Grief - New Scientist",
-   "source": "New Scientist",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzcGN2WjRxbDRJYjRTTHgxY25vRlk1WmcxdTVGS1lmMks1WldjZHhEVUdxeG5Tb05HSHRTOU5zNjNDWDV6REJRXzJZVHhxVmI0UGthVGY4dw?oc=5",
-   "published": "2026-12-19T03:03:16+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "kosmos",
-   "kind": "news",
-   "title": "NASA releases first images from Roman Space Telescope Staff Reporter NASA has released the first images from its Nancy Grace Roman Space Telescope, showcasing its ability to capture vast sections of the universe in high resolution and at remarkable sp",
-   "source": "Instagram",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zWXEtV08xSV80UUVkMUVBR2JISFRySXZEWWg0ajFDTEVscmxudHNvTHBLLWROX09JVDBpUnp1RDZTVExBdm5Pb09QTDFuMFZkWmc?oc=5",
-   "published": "2026-12-19T03:01:06+00:00",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "kosmos",
-   "kind": "rss:phys-org",
-   "title": "Most small near-Earth asteroids are spinning wildly fast",
-   "source": "phys-org",
-   "link": "https://phys.org/news/2026-12-small-earth-asteroids-wildly-fast.html",
-   "published": "2026-12-19T03:00:01+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "militaria",
-   "kind": "news",
-   "title": "The Westin Maui to ring in 2027 with 300-drone show and Oceanfront New Year’s Eve celebration",
-   "source": "Maui Now",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYjlGYWJXWnpBQ0xUVGE2bUZLY096VUZ3bHVBQlEyZWdqakdWLWNYZGM2bkxSVTVGZlpyUHlkbEJNUXg1WTVJMkh5S2htQUxBTW8yNk4yV2xlR1pxVXZubVkwOU1aeXFBS1BWMlowbzhOR2VvRFN0bnROSkFoNlNtTEdSR2pMTUNaVTlIZndNY0s2TnYtbmJpMFlVcVFlUjFTd19zLW9iUmF2MWJQc0llZ2tKZnU4M2V6RDJoQTdxY0JuUQ?oc=5",
-   "published": "2026-12-19T03:00:00+00:00",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "kosmos",
-   "kind": "news",
-   "title": "Controversial officiating mars end of Warriors loss to Raptors",
-   "source": "The Mercury News",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZ2tUTDRNRi1QQWY2YnByLXk0WThqckVYMFUtWk5KVDhCM3dvaFRNYjNjdEgxT0hsQV9ydlRaZ0ZhZFVET0R2d1M0NWxtRERXSzBpVjUtOHVKX0QwSG9FUFBRNllra2U3aUZlQU1pbzI4ZWRMT2g0X19qRVhOS3JScG5UTk15bThSLXY1QQ?oc=5",
-   "published": "2026-12-19T02:57:47+00:00",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "oToBrite launches two plug-and-play camera kits for NVIDIA Jetson developer kits",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTUFOXzZCeXJDRU44NDFjMFAxc2xkbVh4dHFnbVB6aUxFQmpRVEtwR3RlOTFmNFJLRU00el9vUFBXYTJYT3JVTFljQ2VWWXdGVFh5ck04azVEQm9xaVVkVnhQSFVKUkdqNTY4UjY1MmJFYXl6aXpjc2JhQTJuNFVldDA1QkNsdU8xZVNZaTRxeXYxZ1pHR0JyQkhKMWdFWThDam5hbUlNTQ?oc=5",
-   "published": "2026-12-19T02:41:14+00:00",
-   "tier": "T2",
-   "seen": "2026-12-20T01:09:48.246464+00:00"
-  },
-  {
-   "cat": "kosmos",
-   "kind": "rss:ie",
-   "title": "China launches Taijing-6 satellite with world’s largest 30-sq-m umbrella antenna",
-   "source": "ie",
-   "link": "https://interestingengineering.com/space/china-taijing-6-satellite-30-sq-m-umbrella-radar-antenna",
-   "published": "2026-12-19T02:31:56+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "kosmos",
-   "kind": "redakcja",
-   "title": "China’s SAR satellite carries world’s largest 30-square-meter antenna",
-   "source": "Interesting Engineering",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZTZCWkwxdTlMVTlQc1ZVZzMzSU81aGpjNmZraEJZUHFfSXJwMVNfOVZyN3FhcEZFLVBxTDVGWmMtYVVNZzV0QU8wMDVYWVFYcFR1c3BQaDR3YWYwOTJ5bHExcWEyTzlVTVhUMWZMQ1RXRTY1a0VIbk43TkJNTXZTclJzWlhSNjFsU3BHN295ZVhFQ3JhcHJJLVdUMEU2UQ?oc=5",
-   "published": "2026-12-19T02:31:00+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "przemysl",
-   "kind": "news",
-   "title": "Aldar Estates Launches Region's Largest Robotic Fleet",
-   "source": "Construction Business News Middle East",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUjF6RW1OWnZSbGpuTnNOOGU4NTlXVGlzMTRpYmNvRnZYVzJDelZCMm03eF9GVmNlSFpkQkU4MWU2THRvWFByU3BUc25GS2RLQTRWX3BIbTdqSlBiU05NVTl3UHh5NHJWWmRFaUw1LUtaTEY2eGRqWEdpM2xnWDlGN1RGN09IRzQ?oc=5",
-   "published": "2026-12-19T02:21:27+00:00",
-   "seen": "2026-12-19T22:16:09.929859+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "Toyota combines Bastian, part of Vanderlande, viastore into Toyota Automated Logistics",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcUN3a3hWdnFacWgxSzZVTWk0emNlcy1nZFpid2h1NkxvRU5pcE5xdzZKbG52bDRraS01QkVudHZTVnIzSTNTVHByYUFoYk9xWkNYa2IyaTYxb2RSaE5NaVVFTHBYMlRydHZvTm9VclhrWWx0NldQbDFveUtNaE9hcXlOYm9nbXhiMlZmUURQLVNnZzZpYV9KRjZjZFRKRmJMTDM3c2FfQXI4LVg5WENRcThFeGhxR00?oc=5",
-   "published": "2026-12-19T02:13:09+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "Danfoss Deploys OTTO 1500 AMR for material handling",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSkJWbk9GX2JkaEJWZ3BZb1NJR1RPckQtTzFZbnNOYmRFVGZBOFpMcE9EbTNyM09UR0NyaTRkbEFRTnJ0ckdiNXFEeHpJNnF2LVY0X3M0MTVKTVpuTTJBVko4M21wZ2pXSUFYaEp2aWlvQjBJN0tIbHR5VmhJamlDbDJ5NnVOR1FEbDVz?oc=5",
-   "published": "2026-12-19T02:10:16+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T22:16:09.929859+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "Google’s multi-agent Cogentic cracks 34-year-old integer factoring speed limit",
-   "source": "Interesting Engineering",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcVRzTmVITVcxU0tqSEp2Sm9Md0FiejVobV92WERsYXFsY25venRJOTA2UTlBSEpwbWhvTHpZaXNSZU1leTNwd0NZczJacll6NG5JVFhqVDlROXhyRUVvbkdscE9yZVFfUjNLdmNPclNTbzFQQ1ZTYlpxc2pqckRCZEFhSW5NaU9fU0trdFNKUWZVU0RISnVNTnJOTQ?oc=5",
-   "published": "2026-12-19T02:10:00+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "energetyka",
-   "kind": "redakcja",
-   "title": "New battery tech could enable 4-min charging while slashing costs by 80%",
-   "source": "New Atlas",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YQXZIUDN1bWJrVC1fRGxoY3hkZEFpbTFLLU42TmpDZ19GcGFBX2pGWjBLTnhiSXRvX3ZLWG5wTkoya0VQekh3ZXRTWEl3aHlBNkRhdkFWNlpDMG5Gc0M5SWtCR0JobFRiUnhCTw?oc=5",
-   "published": "2026-12-19T02:07:57+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "Are Russian Logistical Movements Into Its Kaliningrad Exclave A Threat?",
-   "source": "TWZ",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdV9zdldMUGFDTUJ0WXkzdlRJY21taS12bzhwa3BuWkNCenREYmt3REw5dFhidkhPWHJNUDlTUVRaR2NLSkVXUFVlNk5aZ2RaZzNkUmU2N1Zla05SQ2NoM3Y2ZC1zVndncFpxSVQyaktsNTMtb3h4cEYzakVlcjFzbGRkVHl2bVFLSWZ6QmVlV0I4LTkxQ0F5SXlB?oc=5",
-   "published": "2026-12-19T02:00:03+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "rss:phys-org",
-   "title": "IRS Direct File helped taxpayers but ended due to industry opposition, shifting political priorities",
-   "source": "phys-org",
-   "link": "https://phys.org/news/2026-12-irs-taxpayers-due-industry-opposition.html",
-   "published": "2026-12-19T02:00:02+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "ai-it",
-   "kind": "news",
-   "title": "Oak Ridge National Lab unveils Lux supercomputer to accelerate AI research",
-   "source": "FOX One",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQnVOMS1RNFdydUwzYXJWRGdEUU56Rk5GRXdWMmhKYTVBQllrTGRtWlZSTmVvald4ZW1GY1JoTkdERldueFkwdlQxNU5DT2tna09iZzF4VnlVam5lOE5HUDdmN1lTeWF6MnJFWXRiRE93S3RYTW5iODk1TEZqdHVILXhpM2tBTWJ4VjF3OHA0YnN3SmxOdXUtVGlGRkpvWE1FbnJIQWF6NGdYOWMwR2xLQ216cURqek9SN0RfMnVIbUkySFox?oc=5",
-   "published": "2026-12-19T01:55:06+00:00",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "Kuka and Contoro bring automated trailer unloading to logistics facilities",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQkZiTjg3OEpibWpac1lhUUxyR2NxUDdzdVFJVDE3S3E4WUVOWmZIYWRmWTVueWhYeFhENUVIMDg3d2xPajJDbENxRG5KYXQ3SVM1dFM4U2hPNkNla0ZqazY4QklDXzRTRC1tQ2QwMWZrRkZBTlVEN2FFbDRackx3Y3Q1WkhpREFKLWx1Q00yeW1NUkxiVWVzZ0hqQmpZWnpMUk05aFZDQ05fQQ?oc=5",
-   "published": "2026-12-19T01:52:59+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "ai-it",
-   "kind": "redakcja",
-   "title": "Dematic and GreyOrange announce strategic AI partnership for warehouse orchestration",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWngwamJET0hUZWVWYVVSb3BnQ2RLVXZLX3JtRG9Ud3VDNWpkQmtjM0R1NzJNcDNBelgtNGlrOVBDdXdid3pGMHdyTVl3aXl3T29UTWtfazI0QXM2dFdsREN3ZlN1UXk2c0RvaG1mOEYwNjJxV2tkSmUtUjNPZUR6dWl3ZzZ6YkxpWjVBSzF0WGYxR2Y3V25kU011ZUZxM3lZemF4VmhiMEVxNXdvSDBZR1NEU2xMbE0?oc=5",
-   "published": "2026-12-19T01:51:11+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "news",
-   "title": "Scientists Discover a Hidden Sleep Problem Among People Who Use Cannabis",
-   "source": "Yahoo Health",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX19CYUwtUzViQUUtNEZlZFotSG16czdZLUdpNW5GYXdPb2EyOXlSQUxsWEQ3eXdvdHFSQVFUWjhXZWhkNGU1M213STZ5R1BxeEFGVEZ6VXE3bE9Rc1ZZVzllUlZ4bHVEYllWS0RmRTR0LWtBemRZZ09yLVotQ3Y1T1RGZWlnNmdvOEJPU3l1RUQySmlCNTYwaDlLM2RMUlRjWGRxdF9TMA?oc=5",
-   "published": "2026-12-19T01:51:00+00:00",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "Humble brings in $24M for its autonomous electric hauler",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR0F6M1VoOWNNMG9vREREOEltczZRWEVsVFZPYUxOTnk5eDNCUXRZNUxmZUpFWVFjdWZreDU0eGR3aUp4SHZtVUlTc0NWVXZjdS00Z2IxQUZ1cG13OGU2c0U1T0dacTU5ZHNKcXFPTUk1cEoyVFdXYkZNUjZZcDczMVhKWEZzd0twTUlXc1lGS3U?oc=5",
-   "published": "2026-12-19T01:48:12+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "przemysl",
-   "kind": "redakcja",
-   "title": "Why modularity is a smarter, more scalable approach to automation",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXhaYXRRR2wyODBSNmRaRWlWendMbXVsT3V6SEV0QU5MM3Y2YWRRTVFDV0tZeDNCSlRrRVR5WmVuS2wwQk5jRTFQRHVCOVh0dV9sRGhzZEloM3pzdnprQXhiMDV5MVpDNmstSjQtRnBYdkhCcDJ1cF95alotVGowWGtoRWhGOGJ6dDNvWk5qRzBseVJWZENrN3ZWVGo?oc=5",
-   "published": "2026-12-19T01:45:37+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "kosmos",
-   "kind": "redakcja",
-   "title": "Senate passes NASA authorization act",
-   "source": "SpaceNews",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02WVlXTkhENG13LXBzQXBVZ3dfU1pNSElzSlc0aVZaekU5TTYyeXlrWVEteFZXYWZmWTFsa1FCSGQxcGlmQUM4aDVFRVlVTVFDU1VwS1N6LXZuUFJfREZPYW1VWG8zZWtZS29SZjF3?oc=5",
-   "published": "2026-12-19T01:40:38+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "przemysl",
-   "kind": "redakcja",
-   "title": "Keenon Robotics introduces DINERBOT T10",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13My1jZm9WTnMyaVl1Z2ctTkNsRjVMbEo0TVFONTdnbmpfajdScVM3Y3E1SldxZFhSQU1CRkx0OEVWRkQtbjFkbHRjSThQVkNBS1BJRWpwdFFKdDVmeWZrZHc0cUp5eFU0bUxKVlJZM0lheV9aV21iR3JfMA?oc=5",
-   "published": "2026-12-19T01:40:21+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "Berkshire Grey opens new innovation center",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMUzRCUExFdUhyWlhaUFVYZzlDSENBRDhCVUphb1haWG9CYmx1UVdESnlLX2JCSDJhdmpwazBjZmJaQnNpUTFQWV9iWFlmNzh1TjlHQmpxckgtNHM0ckRqUUtLTTFneHRobFItOGJRV1kxVjNzSTM5UWl2WkFVS0E?oc=5",
-   "published": "2026-12-19T01:30:24+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "militaria",
-   "kind": "news",
-   "title": "Rain cancels new Hillsboro holiday drone show, sparking questions on event change",
-   "source": "KATU",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV0xMVUduZ0k5TTU5blJUOC1mS3RZWUdkR2dRM1RYNXRKVFlVVG5hMll3RGpVeEo1WE5tUGQ3ZkZwZWcwSUR1UTFXM2VScHNnV2JNdHMyZjRXWjZPb2E5bldsUXc1eGhyMHhZcFFzN25hcVhyZmt5S2NzNEluWW1KZGo3QXdhbDFqeDJPS25abGFIOF9YbUs4a3pWOXNkYVE2cEZKY3VCR3dHQnd3aUE?oc=5",
-   "published": "2026-12-19T01:29:40+00:00",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "Cyngn launches dealer portal to support growing network",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNM1lRd2FXcTdVcjJ6aGRud011cGpaazRNdGdwV05EblpiNEt3c216dnY1SUxVZ0s2V3lraG9XY05mY05DcWFUUWhpaV9XU21Od0lyLVJWNTk5ejVxTmJYVkhjU3BCRHI1bWxDTmpGUlJSTzhQNElFQlNxTERvN2dqMkNWbUFwMTdZOE1INg?oc=5",
-   "published": "2026-12-19T01:23:23+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T22:16:09.929859+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "rss:phys-org",
-   "title": "How a bacterial motor captures proteins during membrane translocation",
-   "source": "phys-org",
-   "link": "https://phys.org/news/2026-12-bacterial-motor-captures-proteins-membrane.html",
-   "published": "2026-12-19T01:20:01+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "przemysl",
-   "kind": "redakcja",
-   "title": "How robotic systems could bring about a new era for warehouses",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcDR5c0NMZGgxdDlPUEsyWFdnOFV1cFg5RDMtY1cya0R1VUV6T0tBdDM3TFNUY1l3eGVLV1kyVWF6cGtHRmtqcDJIY0h3WDdjZ1B5YW54YTdsVXNmTzZySWRxLUpIcGhxbFo4QTRmYjNFUVk3akhmMmpDNWNmSFk1YVRGUFIyNmpiVEpuNTUxVWY?oc=5",
-   "published": "2026-12-19T01:19:00+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T22:16:09.929859+00:00"
-  },
-  {
-   "cat": "ai-it",
-   "kind": "redakcja",
-   "title": "Mecalux scales up tech stack to drive AI agents across software suite",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaHdxM3hwNmlTUEUwRXA4N0tVOEtxaFNBQkZJZTdEZXc4OVJabHZQQWwwTXViNlJUOHk5M2VuNS1UcFladDUtWDFEaHFDNlRQVTdGWlNxQmNFLUNRekdIdE4xNTdWY3hEeHZmOEZpMWk4ckxDb1VyTzF1bWVicldha042eUJaaUNjWnIyclgzOU91Z0stejVDZTdYbm5falE?oc=5",
-   "published": "2026-12-19T01:17:36+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "OMRON launches new mast configuration options for its cart moving AMR",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUUJvMDFRNUk2N0Z4RHl3bmgwWDZoWDdDLVZ4bTlnT2Jpb0RXanVseFotaU5kejdyZFlHenZHMTN6dGVCcnhSSGEwTFlJR29ldk5lSjZMNnNRLVhlYUdhbnFHZ0phUmhpWFpYVVhnT2xCR2FrZXhtV0pNcWVjaWVLM3VsN2dRSHNqNThPaTZEMHRrcDVKMTJxVW05MzBlanl3MEpJ?oc=5",
-   "published": "2026-12-19T01:11:19+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "news",
-   "title": "Stanford Scientists Discover 2 Surprising Clues to Brain Longevity in Your Gut",
-   "source": "Yahoo Health",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTko2QjV1VU5yN3BNRFlrZVZ0bUVCZjRqeFRMS1NvQmJXNzlnNkZrTjNUVWRlUzZsaExNM2dzQzZwa2VqTlJoZnlaLWJQR3ZaMlpOdkJVd2w4eDZDQlRrREluc2hJWHQxeG5SajNoQ0ZqNDd0MlRILVFweWxEWjl4LXRwQzU1T0g5Rkw5MGRTTHdMY09MUzFfYkxYYkFVTzVRNmlUNlN6M3ZKUEdBTlNCN0ZpVXMtbWJyNFRhbVNJRmM?oc=5",
-   "published": "2026-12-19T01:11:00+00:00",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "kosmos",
-   "kind": "news",
-   "title": "Prattville 10-year-old to join NASA Chief Isaacman at Florida rocket launch",
-   "source": "WAFF",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN293akVuSkJaRUR6RmJBZTJ6dEo2enVKNV9jUEZrSUx6eElBdE42U2I2TnBmQ04wOEVvT3p1c3J2VTJtT3pMLWRVbXRwcW1nM1g0VjB1ZFMwTGJBQllIMWk5ci0yZ0dEMFpWcWVMcmtEakV3WGdLejdlUzFSVUZBZFZ6TFliLXNvWDBfa2RqNUJhODlZMkdnX3o4VG5qRjNHYl9KYdIBuAFBVV95cUxPbk5MOWRGWVpRajloZUwzdFBHbnd6Q055cEF5dnZRWUZBR2hNOE5ZM3lSUDRRMkNLbVdMM3ZGeUl0Mzd4LW1Tb3VoNUdtNjhaRkNfNTVPQ0NBeEQxQWRkcDhDSWtMd0ExaDF0NlRUNUpXMjRzdzhIdVlyZWNnVks2TXlERXowTmk2R3BtT2ZPeWJYMU1ac04yZURMSTJWYTZudzFwakRMY1NsY3BGa0NmSFhDcWM4d3ZK?oc=5",
-   "published": "2026-12-19T01:07:00+00:00",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "przemysl",
-   "kind": "news",
-   "title": "China unveils standards roadmap for humanoid robot industry",
-   "source": "Global Times",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OclllRVltejFUc3JjcFlqRDFfWEFVS1VNLWtKQTNUbnctQ3dJamctS1A3WmhFWEF6U01hNDFFZVlwZnpkd0JIUUowMTFPeXgzWUNkZk1pTHBOQlk0d2Z4OVlR?oc=5",
-   "published": "2026-12-19T00:59:00+00:00",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "nauka",
-   "kind": "redakcja",
-   "title": "Topic: iimplants",
-   "source": "Ars Technica",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1valJpUlVQcTdHQmtWSU9QeFdLNHlDTjJnYk5VXzkzMEJ4aDBnc0d5YkhodVFaZnpNLUpxVW9iaXpId1NRVEh6VW5tczM4YWM?oc=5",
-   "published": "2026-12-19T00:55:08+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T22:16:09.929859+00:00"
-  },
-  {
-   "cat": "przemysl",
-   "kind": "redakcja",
-   "title": "Locus Robotics",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GUnp1U1pmYnpnakl6QXpjeUVXb2R2X1BmUXlya0s2MUhiTHlnVlRKVkY2M0JMSGlWMEZtS0NXc1BXWkxkWHhQUGwwR0dBdHFFR3pCai1fbzNqQQ?oc=5",
-   "published": "2026-12-19T00:52:12+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T13:20:58.572600+00:00"
-  },
-  {
-   "cat": "przemysl",
-   "kind": "redakcja",
-   "title": "Moffett Automation, SSI Schaefer partner to deliver free-roaming pallet shuttles",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ1JNN3hHNHZzVzd0YklnbEhuVExnMkgyLWVqQ19jUWh1aUlkZlBUa09malFPMEtWUWc1d2p6MVoxSVZXQjFXQXBSNVpCOTA1cGZBOXBYbm9RUUtyQjRnRFZBaUJGSmw1WnlLeW5OU1h5RHVXWEdNZlB1eTlLUlozaDhmZ2FpNFhNOW1VWjFsRVlKODJGa25MbjVoSmZfdU1JeEE?oc=5",
-   "published": "2026-12-19T00:36:48+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T06:25:14.023193+00:00"
-  },
-  {
-   "cat": "ai-it",
-   "kind": "redakcja",
-   "title": "Chinese humanoid developer ROBOTERA raises over $200M",
-   "source": "The Robot Report",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTXEtU2gwQTZUZXJVNkVuZWR3QnFTMm1maWg0ZkhWQVFFZm1PRHhTSjk0RGVINDEyNFZua1BvaVNuM2hwS2FOcWhES1BwMzkwTG1oRTcyQnNOTnpFSXNtYWR1d3dXVzFyVV9jWS16cEpjTmE4Nl8tYktaMTQ3bS1HMkF3UUV0TVdMMlVLNQ?oc=5",
-   "published": "2026-12-19T00:32:56+00:00",
-   "tier": "T2",
-   "seen": "2026-12-19T22:16:09.929859+00:00"
   }
  ]
 }
